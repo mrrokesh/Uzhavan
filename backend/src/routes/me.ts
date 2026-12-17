@@ -50,7 +50,7 @@ meRouter.patch(
           : {}),
       },
     });
-    res.json(publicUser(updated));
+    res.json(publicUser({ ...updated, email: user.email }));
   }),
 );
 

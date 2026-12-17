@@ -39,6 +39,17 @@ export async function currentUser(req: Request): Promise<User> {
     );
   }
 
+  if (user.loginOwnerId) {
+    const owner = await prisma.user.findUnique({
+      where: { id: user.loginOwnerId },
+      select: { status: true, email: true, role: true, loginOwnerId: true },
+    });
+    if (!owner || owner.status !== "ACTIVE" || owner.loginOwnerId ||
+        !["ADMIN", "STAFF"].includes(owner.role) || ["ADMIN", "STAFF"].includes(user.role)) {
+      throw new HttpError(403, "This profile is unavailable.");
+    }
+    return { ...user, email: owner.email };
+  }
   return user;
 }
 

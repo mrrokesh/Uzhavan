@@ -213,6 +213,12 @@ enum BookingStatus {
 model User {
   id           String @id @default(cuid())
   email        String @unique
+  // Only the primary login owns a credential. Linked marketplace profiles
+  // use an internal non-email key and sign in through their owner.
+  loginOwnerId String?
+  loginOwner   User? @relation("LoginProfiles", fields: [loginOwnerId], references: [id], onDelete: Restrict)
+  profiles     User[] @relation("LoginProfiles")
+  @@unique([loginOwnerId, role])
   /// Peppered bcrypt, stored as "v<pepperVersion>$<bcrypt>". See src/crypto.ts.
   passwordHash String
   role         Role

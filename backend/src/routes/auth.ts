@@ -16,6 +16,7 @@ export const authRouter = Router();
 const loginBody = z.object({
   email: z.string().trim().email().toLowerCase(),
   password: z.string().min(1),
+  appRole: z.enum(["BUYER", "FARMER", "DRIVER"]).optional(),
 });
 
 const base = {
@@ -184,7 +185,7 @@ authRouter.post(
 authRouter.post(
   "/login",
   asyncHandler(async (req, res) => {
-    const { email, password } = loginBody.parse(req.body);
+    const { email, password, appRole } = loginBody.parse(req.body);
 
     // Burst protection for the address, before anything touches the database.
     enforce(req, "login", LIMITS.login);
@@ -203,7 +204,7 @@ authRouter.post(
 
     // Same error either way, so this can't be used to discover which emails
     // are registered.
-    if (!user || !(await verifyPassword(password, user.passwordHash))) {
+    if (!user || user.loginOwnerId || !(await verifyPassword(password, user.passwordHash))) {
       if (user) {
         const failures = user.failedLogins + 1;
         const freeze = lockoutSeconds(failures);
@@ -256,6 +257,18 @@ authRouter.post(
     }
     clear(`login:${callerIp(req)}`);
 
+    // Only pre-provisioned profiles can share a login. Never send a
+    // console token to a mobile client requesting a marketplace role.
+    if (appRole && (user.role === "ADMIN" || user.role === "STAFF")) {
+      const profile = await prisma.user.findUnique({
+        where: { loginOwnerId_role: { loginOwnerId: user.id, role: appRole } },
+      });
+      if (!profile || profile.status !== "ACTIVE") {
+        throw new HttpError(403, "This profile is unavailable.");
+      }
+      res.json({ token: signToken(profile.id), user: publicUser({ ...profile, email: user.email }) });
+      return;
+    }
     res.json({ token: signToken(user.id), user: publicUser(user) });
   }),
 );
