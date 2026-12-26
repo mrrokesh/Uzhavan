@@ -211,20 +211,24 @@ enum BookingStatus {
 }
 
 model User {
-  id           String @id @default(cuid())
-  email        String @unique
+  blocksMade      Block[]  @relation("Blocker")
+  blocksReceived  Block[]  @relation("Blocked")
+  reportsMade     Report[] @relation("Reporter")
+  reportsReceived Report[] @relation("Reported")
+
+  id           String  @id @default(cuid())
+  email        String  @unique
   // Only the primary login owns a credential. Linked marketplace profiles
   // use an internal non-email key and sign in through their owner.
   loginOwnerId String?
-  loginOwner   User? @relation("LoginProfiles", fields: [loginOwnerId], references: [id], onDelete: Restrict)
-  profiles     User[] @relation("LoginProfiles")
-  @@unique([loginOwnerId, role])
+  loginOwner   User?   @relation("LoginProfiles", fields: [loginOwnerId], references: [id], onDelete: Restrict)
+  profiles     User[]  @relation("LoginProfiles")
   /// Peppered bcrypt, stored as "v<pepperVersion>$<bcrypt>". See src/crypto.ts.
   passwordHash String
   role         Role
   name         String
   phone        String
-  avatarKey    String @default("buyer")
+  avatarKey    String  @default("buyer")
 
   // Buyer profile (null for farmers / drivers)
   business         String?
@@ -315,6 +319,7 @@ model User {
 
   createdAt DateTime @default(now())
 
+  @@unique([loginOwnerId, role])
   @@index([verification])
   @@index([status])
   @@index([role])
@@ -773,29 +778,29 @@ model KycDocument {
 }
 
 model Farm {
-  id            String         @id @default(cuid())
-  owner         User           @relation(fields: [ownerId], references: [id], onDelete: Cascade)
-  ownerId       String         @unique
-  name          String
-  ownerName     String
-  district      String
+  id              String         @id @default(cuid())
+  owner           User           @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  ownerId         String         @unique
+  name            String
+  ownerName       String
+  district        String
   /// Free-text `district` resolved to one of Tamil Nadu's 38 districts, so
   /// radius filtering runs as an indexed IN rather than in memory.
   /// See src/data/districts.ts.
-  districtKey   String?
-  location      String
+  districtKey     String?
+  location        String
   /// Average of `ratingCount` reviews. 5 with no reviews is a placeholder, not
   /// a claim — the app shows "new" rather than five stars until there are some.
-  rating        Float          @default(5)
-  ratingCount   Int            @default(0)
-  avatarKey     String         @default("arul")
+  rating          Float          @default(5)
+  ratingCount     Int            @default(0)
+  avatarKey       String         @default("arul")
   /// A picture the farmer took of themselves. Served from FarmAvatar.
   hasAvatar       Boolean        @default(false)
   avatarUpdatedAt DateTime?
   avatar          FarmAvatar?
-  crops         Crop[]
-  conversations Conversation[]
-  createdAt     DateTime       @default(now())
+  crops           Crop[]
+  conversations   Conversation[]
+  createdAt       DateTime       @default(now())
 
   @@index([districtKey])
 }
@@ -992,8 +997,8 @@ model Order {
 }
 
 model TruckBooking {
-  id       String @id @default(cuid())
-  code     String @unique
+  id       String  @id @default(cuid())
+  code     String  @unique
   order    Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
   orderId  String  @unique
   /// Empty once every offered driver has passed. Any online driver who can
@@ -1016,16 +1021,16 @@ model TruckBooking {
   proofReceivedBy String?
   cancelReason    String?
 
-  createdAt   DateTime  @default(now())
-  paidAt      DateTime?
+  createdAt    DateTime  @default(now())
+  paidAt       DateTime?
   /// Staff must approve a paid truck booking before a driver can take it.
   approvedAt   DateTime?
   approvedById String?
-  acceptedAt  DateTime?
-  arrivedAt   DateTime?
-  loadedAt    DateTime?
-  inTransitAt DateTime?
-  deliveredAt DateTime?
+  acceptedAt   DateTime?
+  arrivedAt    DateTime?
+  loadedAt     DateTime?
+  inTransitAt  DateTime?
+  deliveredAt  DateTime?
 
   events BookingEvent[]
   passes DriverPass[]
@@ -1037,14 +1042,14 @@ model TruckBooking {
 
 /// A failure reported by one of the phone apps.
 model ClientReport {
-  id        String    @id @default(cuid())
+  id        String   @id @default(cuid())
   app       AppKind
   platform  Platform
   message   String
   path      String?
   status    Int?
   userId    String?
-  createdAt DateTime  @default(now())
+  createdAt DateTime @default(now())
 
   @@index([createdAt])
   @@index([app, platform])
@@ -1070,4 +1075,48 @@ model BookingEvent {
   status    BookingStatus
   note      String?
   createdAt DateTime      @default(now())
+}
+
+/// One person hiding another. Chat and listings are cut off in both directions.
+model Block {
+  blocker   User     @relation("Blocker", fields: [blockerId], references: [id], onDelete: Cascade)
+  blockerId String
+  blocked   User     @relation("Blocked", fields: [blockedId], references: [id], onDelete: Cascade)
+  blockedId String
+  createdAt DateTime @default(now())
+
+  @@id([blockerId, blockedId])
+  @@index([blockedId])
+}
+
+enum ReportReason {
+  SPAM
+  FRAUD
+  ABUSE
+  INAPPROPRIATE
+  OTHER
+}
+
+enum ReportStatus {
+  OPEN
+  ACTIONED
+  DISMISSED
+}
+
+/// A complaint about a listing or a chat, for staff to review.
+model Report {
+  id         String       @id @default(cuid())
+  reporter   User         @relation("Reporter", fields: [reporterId], references: [id], onDelete: Cascade)
+  reporterId String
+  target     User         @relation("Reported", fields: [targetId], references: [id], onDelete: Cascade)
+  targetId   String
+  /// What was reported, copied so it survives an edit or removal.
+  context    String
+  reason     ReportReason
+  details    String?
+  status     ReportStatus @default(OPEN)
+  createdAt  DateTime     @default(now())
+  resolvedAt DateTime?
+
+  @@index([status, createdAt])
 }

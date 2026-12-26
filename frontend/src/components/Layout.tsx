@@ -69,6 +69,7 @@ export function Layout() {
           <div className="nav-section">Platform</div>
           <NavLink to="/settings">Settings</NavLink>
           {can("CONFIG_WRITE") && <NavLink to="/announcements">Announcements</NavLink>}
+          <NavLink to="/reports">Reports</NavLink>
           <NavLink to="/errors">
             App errors
             {(overview.data?.errorsToday ?? 0) > 0 && <span className="count">{overview.data?.errorsToday}</span>}

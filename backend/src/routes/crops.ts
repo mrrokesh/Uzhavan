@@ -2,6 +2,7 @@ import { Router } from "express";
 import { z } from "zod";
 import { prisma } from "../db.js";
 import { currentUser } from "../session.js";
+import { blockedIds } from "../blocks.js";
 import { asyncHandler, HttpError } from "../http.js";
 import {
   DISTRICT_NAMES,
@@ -144,6 +145,7 @@ cropsRouter.get(
     const nearbyNames =
       origin && p.radiusKm ? districtsWithin(origin, p.radiusKm).map((d) => d.name) : null;
 
+    const hidden = await blockedIds(user.id);
     const crops = await prisma.crop.findMany({
       where: {
         listed: true,
@@ -159,6 +161,7 @@ cropsRouter.get(
         farm: {
           owner: {
             status: "ACTIVE",
+            id: { notIn: hidden },
             ...(p.verifiedOnly ? { verification: "VERIFIED" } : {}),
           },
           ...(nearbyNames ? { districtKey: { in: nearbyNames } } : {}),

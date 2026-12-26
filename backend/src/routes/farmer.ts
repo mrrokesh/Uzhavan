@@ -3,6 +3,7 @@ import sharp from "sharp";
 import { z } from "zod";
 import { prisma } from "../db.js";
 import { requireFarm } from "../session.js";
+import { blockedIds } from "../blocks.js";
 import { asyncHandler, HttpError } from "../http.js";
 import { districtsWithin, resolveDistrict } from "../data/districts.js";
 import { notify } from "../notifications.js";
@@ -441,12 +442,13 @@ farmerRouter.get(
 
     const scope = origin ? { districtKey: { in: nearbyNames } } : {};
 
+    const hidden = await blockedIds(farm.ownerId);
     const [requests, buyers, myCategories] = await Promise.all([
       // Every request raised by a buyer in range, whoever the seller was.
       prisma.cropRequest.findMany({
         where: {
           createdAt: { gte: new Date(Date.now() - 90 * 24 * 60 * 60 * 1000) },
-          buyer: { ...scope, status: "ACTIVE" },
+          buyer: { ...scope, status: "ACTIVE", id: { notIn: hidden } },
         },
         select: {
           quantityKg: true,
@@ -458,7 +460,7 @@ farmerRouter.get(
         },
       }),
       prisma.user.findMany({
-        where: { role: "BUYER", status: "ACTIVE", ...scope },
+        where: { role: "BUYER", status: "ACTIVE", ...scope, id: { notIn: hidden } },
         select: {
           id: true,
           name: true,

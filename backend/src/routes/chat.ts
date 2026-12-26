@@ -3,6 +3,7 @@ import { z } from "zod";
 import { prisma } from "../db.js";
 import { currentUser } from "../session.js";
 import { asyncHandler, HttpError } from "../http.js";
+import { assertNotBlocked, blockedIds } from "../blocks.js";
 
 export const chatRouter = Router();
 
@@ -65,7 +66,9 @@ chatRouter.get(
     const farm = await prisma.farm.findUnique({ where: { ownerId: user.id }, select: { id: true } });
 
     const rows = await prisma.conversation.findMany({
-      where: farm ? { farmId: farm.id } : { buyerId: user.id },
+      where: farm
+        ? { farmId: farm.id, buyerId: { notIn: await blockedIds(user.id) } }
+        : { buyerId: user.id, farm: { ownerId: { notIn: await blockedIds(user.id) } } },
       include: withParticipants,
       orderBy: { lastMessageAt: "desc" },
       take: 100,
@@ -101,6 +104,7 @@ chatRouter.post(
       if (!buyer || buyer.role !== "BUYER" || buyer.status !== "ACTIVE") {
         throw new HttpError(404, "Buyer not found");
       }
+      await assertNotBlocked(user.id, buyer.id);
       const convo = await prisma.conversation.upsert({
         where: { buyerId_farmId: { buyerId: buyer.id, farmId: farm.id } },
         create: { buyerId: buyer.id, farmId: farm.id },
@@ -117,6 +121,7 @@ chatRouter.post(
 
     const farm = await prisma.farm.findUnique({ where: { id: farmId } });
     if (!farm) throw new HttpError(404, "Farm not found");
+    await assertNotBlocked(user.id, farm.ownerId);
 
     if (cropId) {
       const crop = await prisma.crop.findUnique({ where: { id: cropId } });
@@ -181,6 +186,7 @@ chatRouter.post(
     const user = await currentUser(req);
     const { convo, isBuyer } = await loadMine(String(req.params.id), user.id);
     const { body } = sendBody.parse(req.body);
+    await assertNotBlocked(user.id, isBuyer ? convo.farm.ownerId : convo.buyerId);
 
     const message = await prisma.$transaction(async (tx) => {
       const created = await tx.message.create({

@@ -18,6 +18,7 @@ import { Payments } from "./pages/Payments";
 import { Tracking } from "./pages/Tracking";
 import { Payouts } from "./pages/Payouts";
 import { Errors } from "./pages/Errors";
+import { Reports } from "./pages/Reports";
 import { Trucks } from "./pages/Trucks";
 
 const queryClient = new QueryClient({
@@ -47,6 +48,7 @@ function Gate() {
         <Route path="tracking" element={<Tracking />} />
         <Route path="trucks" element={<Trucks />} />
         <Route path="errors" element={<Errors />} />
+        <Route path="reports" element={<Reports />} />
         <Route path="announcements" element={<Announcements />} />
         <Route path="payments" element={<Payments />} />
         <Route path="payouts" element={<Payouts />} />
