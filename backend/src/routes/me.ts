@@ -1,5 +1,8 @@
 import { Router } from "express";
 import { z } from "zod";
+import { verifyPassword } from "../auth.js";
+import { LIMITS, enforce } from "../ratelimit.js";
+import { deleteAccount } from "./deleteAccount.js";
 import { prisma } from "../db.js";
 import { currentUser, publicUser, requireRole } from "../session.js";
 import { asyncHandler, HttpError } from "../http.js";
@@ -51,6 +54,29 @@ meRouter.patch(
       },
     });
     res.json(publicUser({ ...updated, email: user.email }));
+  }),
+);
+
+/** Delete the signed-in account. The password is asked again on purpose. */
+meRouter.post(
+  "/delete",
+  asyncHandler(async (req, res) => {
+    const user = await currentUser(req);
+    enforce(req, "delete-account", LIMITS.login, user.id);
+    const { password } = z.object({ password: z.string().min(1) }).parse(req.body);
+
+    // A linked profile has no password of its own; the owner's is the one typed.
+    const credential = await prisma.user.findUnique({
+      where: { id: user.loginOwnerId ?? user.id },
+      select: { passwordHash: true },
+    });
+    if (!credential || !(await verifyPassword(password, credential.passwordHash))) {
+      throw new HttpError(400, "That password is incorrect");
+    }
+
+    // Re-read: for a linked profile, `user.email` above is the owner's.
+    await deleteAccount(await prisma.user.findUniqueOrThrow({ where: { id: user.id } }));
+    res.json({ deleted: true });
   }),
 );
 

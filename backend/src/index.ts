@@ -19,6 +19,7 @@ import { chatRouter } from "./routes/chat.js";
 import { assistantRouter } from "./routes/assistant.js";
 import { notificationsRouter } from "./routes/notifications.js";
 import { meRouter } from "./routes/me.js";
+import { legalRouter } from "./routes/legal.js";
 import { verificationRouter } from "./routes/verification.js";
 import { moderationRouter } from "./routes/moderation.js";
 import { adminRouter } from "./routes/admin.js";
@@ -71,6 +72,7 @@ const adminDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../
 const adminIndex = path.join(adminDir, "index.html");
 const adminReady = fs.existsSync(adminIndex);
 
+app.use(legalRouter);
 app.use(express.static(adminDir, { index: false, maxAge: "1h" }));
 
 // Health checks call GET / without asking for HTML. A browser gets the console.
