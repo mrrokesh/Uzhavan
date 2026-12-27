@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { DeleteAccount } from "../../components/DeleteAccount";
 import { ActivityIndicator, Image, ScrollView, StyleSheet, Switch, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { Screen } from "../../components/Chrome";
@@ -146,6 +147,7 @@ export function DriverAccount() {
         <View style={{ marginTop: 20, flexDirection: "row" }}>
           <OutlineButton label="Sign out" tone="danger" icon="log-out-outline" onPress={() => void signOut()} />
         </View>
+        <DeleteAccount />
         <Text style={styles.foot}>{APP_NAME} · Direct from Tamil Nadu farms</Text>
       </FormScroll>
     </Screen>

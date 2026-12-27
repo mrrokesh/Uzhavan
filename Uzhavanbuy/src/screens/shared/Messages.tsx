@@ -1,3 +1,4 @@
+import { SafetyActions } from "../../components/Safety";
 import { useCallback, useState } from "react";
 import {
   ActivityIndicator,
@@ -8,6 +9,7 @@ import {
   StyleSheet,
   Text,
   View,
+  Alert,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useFocusEffect, useNavigation, useRoute, type RouteProp } from "@react-navigation/native";
@@ -96,6 +98,7 @@ export function ChatThread() {
   const markRead = useMarkConversationRead(conversationId);
   const [text, setText] = useState("");
   const [working, setWorking] = useState(false);
+  const navigation = useNavigation();
 
   const markReadMutate = markRead.mutate;
   useFocusEffect(
@@ -111,6 +114,9 @@ export function ChatThread() {
     setText("");
     try {
       await send.mutateAsync(body);
+    } catch (err) {
+      setText(body);
+      Alert.alert("Message not sent", err instanceof Error ? err.message : "Try again.");
     } finally {
       setWorking(false);
     }
@@ -141,6 +147,7 @@ export function ChatThread() {
         }
       >
         <AppHeader title={name} />
+        <SafetyActions subject={{ conversationId }} onBlocked={() => navigation.goBack()} />
         <ChatScroll contentContainerStyle={styles.pad}>
           {messages.isLoading ? (
             <ActivityIndicator color={colors.forest} style={{ marginTop: 40 }} />

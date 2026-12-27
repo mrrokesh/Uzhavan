@@ -1,4 +1,5 @@
 import { ActivityIndicator, Image, StyleSheet, Text, View } from "react-native";
+import { DeleteAccount } from "../../components/DeleteAccount";
 import { Ionicons } from "@expo/vector-icons";
 import { Screen } from "../../components/Chrome";
 import { FormScroll } from "../../components/keyboard";
@@ -73,6 +74,7 @@ export function FarmerAccount() {
         <View style={{ marginTop: 20, flexDirection: "row" }}>
           <OutlineButton label="Sign out" tone="danger" icon="log-out-outline" onPress={() => void signOut()} />
         </View>
+        <DeleteAccount />
         <Text style={styles.foot}>{APP_NAME} · Direct from Tamil Nadu farms</Text>
       </FormScroll>
     </Screen>

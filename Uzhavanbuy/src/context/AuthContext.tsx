@@ -169,7 +169,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signIn = useCallback(
     async (email: string, password: string) => {
       await apply(
-        await api<AuthSession>("/auth/login", { method: "POST", body: { email, password } }),
+        await api<AuthSession>("/auth/login", { method: "POST", body: { email, password, appRole: "BUYER" } }),
       );
     },
     [apply],

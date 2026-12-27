@@ -1,3 +1,4 @@
+import { SafetyActions } from "../components/Safety";
 import { useState } from "react";
 import { ActivityIndicator, Alert, Image, Pressable, Share, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
@@ -157,6 +158,7 @@ export function CropDetail() {
             <Ionicons name="chatbubble-ellipses-outline" size={16} color={colors.forest} />
             <Text style={styles.messageText}>Message farmer</Text>
           </Pressable>
+          <SafetyActions subject={{ cropId: crop.id }} onBlocked={() => navigation.goBack()} />
 
           <View style={styles.thumbs}>
             {crop.gallery.slice(0, 3).map((src, i) => (

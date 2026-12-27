@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { DeleteAccount } from "../components/DeleteAccount";
 import type { ImageSourcePropType } from "react-native";
 import { ActivityIndicator, Image, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
@@ -205,6 +206,7 @@ export function Profile() {
         <View style={{ marginTop: 8, flexDirection: "row" }}>
           <OutlineButton label="Sign out" tone="danger" icon="log-out-outline" onPress={() => void signOut()} />
         </View>
+        <DeleteAccount />
         <Text style={styles.foot}>{APP_NAME} · Direct from Tamil Nadu farms</Text>
       </ScrollView>
     </Screen>

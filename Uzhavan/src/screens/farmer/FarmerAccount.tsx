@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { DeleteAccount } from "../../components/DeleteAccount";
 import { Pressable, ScrollView, StyleSheet, Switch, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
@@ -128,6 +129,7 @@ export function FarmerAccount() {
           <Ionicons name="log-out-outline" size={16} color={colors.danger} />
           <Text style={styles.logoutText}>{t("profile.logout")}</Text>
         </Pressable>
+        <DeleteAccount />
       </ScrollView>
     </Screen>
   );

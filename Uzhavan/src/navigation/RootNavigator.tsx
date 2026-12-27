@@ -9,6 +9,7 @@ import {
   createNavigationContainerRef,
 } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import { AnimatedLogo } from "../components/AnimatedLogo";
 import { Logo } from "../components/Logo";
 import { AppProvider } from "../context/AppContext";
 import { useAuth } from "../context/AuthContext";
@@ -300,11 +301,21 @@ function AuthStack() {
   );
 }
 
-function BootSplash() {
+/**
+ * What shows while the app wakes up. The first time, the sprout grows; it
+ * plays once per launch so a later reconnect doesn't replay it.
+ */
+function BootSplash({ intro, onDone }: { intro: boolean; onDone: () => void }) {
   return (
-    <View style={{ flex: 1, backgroundColor: colors.cream, alignItems: "center", justifyContent: "center", gap: 16 }}>
-      <Logo />
-      <ActivityIndicator color={colors.forest} />
+    <View style={{ flex: 1, backgroundColor: colors.white, alignItems: "center", justifyContent: "center", gap: 16 }}>
+      {intro ? (
+        <AnimatedLogo size={120} onDone={onDone} />
+      ) : (
+        <>
+          <Logo />
+          <ActivityIndicator color={colors.forest} />
+        </>
+      )}
     </View>
   );
 }
@@ -351,10 +362,11 @@ export function RootNavigator() {
   const { ready: languageReady, language } = useI18n();
   const { ready, offline, token, role, signOut } = useAuth();
   const lock = useAppLock(Boolean(token));
+  const [introDone, setIntroDone] = useState(false);
   useNotificationRouting();
 
-  const gate = !languageReady || !ready || lock.checking ? (
-    <BootSplash />
+  const gate = !introDone || !languageReady || !ready || lock.checking ? (
+    <BootSplash intro={!introDone} onDone={() => setIntroDone(true)} />
   ) : !language ? (
     <LanguagePick />
   ) : lock.askToEnable ? (

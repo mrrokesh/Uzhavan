@@ -39,7 +39,8 @@ const ROLES = ALL_ROLES.filter((r) => APP_ROLES.includes(r.role));
 
 export function Login() {
   const navigation = useNavigation<NativeStackNavigationProp<AuthStackParamList>>();
-  const { t } = useI18n();
+  const { t, language } = useI18n();
+  const [appRole, setAppRole] = useState<Role>("FARMER");
   const { signIn } = useAuth();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -54,7 +55,7 @@ export function Login() {
     setWorking(true);
     setError(null);
     try {
-      await signIn(email.trim(), password);
+      await signIn(email.trim(), password, appRole);
     } catch (err) {
       setError(errorMessage(err));
     } finally {
@@ -70,6 +71,16 @@ export function Login() {
           <Text style={styles.h1}>{t("login.welcome")}</Text>
           <Text style={styles.lead}>{t("login.lead")}</Text>
 
+          <View style={styles.segment}>
+            {ROLES.map(({ role }) => (
+              <Pressable key={role} accessibilityRole="radio" accessibilityState={{ checked: appRole === role }}
+                onPress={() => setAppRole(role)} style={[styles.segmentItem, appRole === role && styles.segmentOn]}>
+                <Text style={[styles.segmentText, appRole === role && { color: colors.white }]}>
+                  {role === "DRIVER" ? (language === "ta" ? "ஓட்டுநர்" : "Driver") : (language === "ta" ? "விவசாயி" : "Farmer")}
+                </Text>
+              </Pressable>
+            ))}
+          </View>
           <View style={styles.form}>
             <Field
               label={t("login.email")}

@@ -61,7 +61,7 @@ type AuthState = {
   token: string | null;
   user: ApiUser | null;
   role: Role | null;
-  signIn: (email: string, password: string) => Promise<void>;
+  signIn: (email: string, password: string, appRole?: Role) => Promise<void>;
   signUp: (input: RegisterInput) => Promise<void>;
   signOut: () => Promise<void>;
   retry: () => void;
@@ -173,9 +173,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [attempt]);
 
   const signIn = useCallback(
-    async (email: string, password: string) => {
+    async (email: string, password: string, appRole?: Role) => {
       await apply(
-        await api<AuthSession>("/auth/login", { method: "POST", body: { email, password } }),
+        await api<AuthSession>("/auth/login", { method: "POST", body: { email, password, appRole: appRole ?? "FARMER" } }),
       );
     },
     [apply],
