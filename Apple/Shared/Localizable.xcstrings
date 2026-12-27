@@ -1,0 +1,7809 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%.1f km away": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f கி.மீ. தொலைவில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f km thoorathil"
+          }
+        }
+      }
+    },
+    "%.1f ★ · %lld reviews": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f ★ · %lld மதிப்புரைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f ★ · %lld madhippuraigal"
+          }
+        }
+      }
+    },
+    "%lld kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld கிலோ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kilo"
+          }
+        }
+      }
+    },
+    "%lld kg available": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld கிலோ உள்ளது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kilo ulladhu"
+          }
+        }
+      }
+    },
+    "%lld orders": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ஆர்டர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ordergal"
+          }
+        }
+      }
+    },
+    "%lld requests · %lld kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld கோரிக்கைகள் · %lld கிலோ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld korikkaigal · %lld kilo"
+          }
+        }
+      }
+    },
+    "%lld stars": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld நட்சத்திரங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld natchathirangal"
+          }
+        }
+      }
+    },
+    "%lld%% on loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏற்றும்போது %lld%%"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yetrumbodhu %lld%%"
+          }
+        }
+      }
+    },
+    "6-digit code": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6 இலக்கக் குறியீடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6 ilakka kuriyidu"
+          }
+        }
+      }
+    },
+    "Accept at ₹%lld/kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கிலோ ₹%lldக்கு ஏற்கவும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kilo ₹%lld-ku yerka"
+          }
+        }
+      }
+    },
+    "Accept job": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேலையை ஏற்கவும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velaiyai yerka"
+          }
+        }
+      }
+    },
+    "Accepted": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏற்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yerkappattadhu"
+          }
+        }
+      }
+    },
+    "Account": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanakku"
+          }
+        }
+      }
+    },
+    "Account locked": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணக்கு பூட்டப்பட்டுள்ளது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanakku poottappattulladhu"
+          }
+        }
+      }
+    },
+    "Account number": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணக்கு எண்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanakku enn"
+          }
+        }
+      }
+    },
+    "Active": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நடப்பில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nadappil"
+          }
+        }
+      }
+    },
+    "Add crop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிர் சேர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payir serkka"
+          }
+        }
+      }
+    },
+    "Advance on loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரக்கு ஏற்றும்போது முன்பணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sarakku yetrumbodhu munpanam"
+          }
+        }
+      }
+    },
+    "After delivery": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விநியோகத்திற்குப் பின்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viniyogathukku pin"
+          }
+        }
+      }
+    },
+    "All": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அனைத்தும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anaithum"
+          }
+        }
+      }
+    },
+    "Allow notifications in Settings first.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அமைப்புகளில் அறிவிப்புகளை அனுமதிக்கவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amaippugalil arivippugalai anumadhikkavum."
+          }
+        }
+      }
+    },
+    "Andaman and Nicobar Islands": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அந்தமான் நிக்கோபார் தீவுகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andaman and Nicobar Islands"
+          }
+        }
+      }
+    },
+    "Andhra Pradesh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆந்திரப் பிரதேசம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andhra Pradesh"
+          }
+        }
+      }
+    },
+    "Announcements": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பொது அறிவிப்புகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podhu arivippugal"
+          }
+        }
+      }
+    },
+    "App Issue": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செயலியில் சிக்கல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seyaliyil sikkal"
+          }
+        }
+      }
+    },
+    "Apply": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயன்படுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payanpaduthu"
+          }
+        }
+      }
+    },
+    "Approved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஒப்புதல் அளிக்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppudhal alikkappattadhu"
+          }
+        }
+      }
+    },
+    "Ariyalur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அரியலூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ariyalur"
+          }
+        }
+      }
+    },
+    "Arrival in %lld min": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld நிமிடங்களில் வரும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nimidangalil varum"
+          }
+        }
+      }
+    },
+    "Arrived Pickup": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏற்றுமிடத்தை அடைந்தது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yetrumidathai adaindhadhu"
+          }
+        }
+      }
+    },
+    "Arrived at pickup": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏற்றுமிடத்தை அடைந்தேன்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yetrumidathai adaindhen"
+          }
+        }
+      }
+    },
+    "Arunachal Pradesh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அருணாசலப் பிரதேசம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arunachal Pradesh"
+          }
+        }
+      }
+    },
+    "Ask Uzhavan": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உழவனிடம் கேளுங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzhavanidam kelungal"
+          }
+        }
+      }
+    },
+    "Assam": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அசாம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assam"
+          }
+        }
+      }
+    },
+    "Assigned": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஒதுக்கப்பட்டுள்ளது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odhukkappattulladhu"
+          }
+        }
+      }
+    },
+    "Availability": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேலைக்குத் தயாரா?"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velaikku thayaaraa?"
+          }
+        }
+      }
+    },
+    "Awaiting Truck": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரிக்காகக் காத்திருக்கிறது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laarikkaaga kaathirukkiradhu"
+          }
+        }
+      }
+    },
+    "Awaiting buyer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாங்குபவரின் பதிலுக்காக"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaangubavarin badhilukkaaga"
+          }
+        }
+      }
+    },
+    "Back to sign in": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உள்நுழைவுக்குத் திரும்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ul nuzhaivukku thirumbu"
+          }
+        }
+      }
+    },
+    "Balance after delivery": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விநியோகத்திற்குப் பின் மீதித்தொகை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viniyogathukku pin meedhi thogai"
+          }
+        }
+      }
+    },
+    "Banana": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாழை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaazhai"
+          }
+        }
+      }
+    },
+    "Bank account": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வங்கிக் கணக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vangi kanakku"
+          }
+        }
+      }
+    },
+    "Bank account linked": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வங்கிக் கணக்கு இணைக்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vangi kanakku inaikkappattadhu"
+          }
+        }
+      }
+    },
+    "Base fare": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அடிப்படைக் கட்டணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adippadai kattanam"
+          }
+        }
+      }
+    },
+    "Base fare ₹": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அடிப்படைக் கட்டணம் ₹"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adippadai kattanam ₹"
+          }
+        }
+      }
+    },
+    "Beneficiary": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயனாளியின் பெயர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payanaliyin peyar"
+          }
+        }
+      }
+    },
+    "Bihar": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பீகார்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bihar"
+          }
+        }
+      }
+    },
+    "Body": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வண்டி வகை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vandi vagai"
+          }
+        }
+      }
+    },
+    "Book truck · ₹%lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரியை முன்பதிவு செய் · ₹%lld"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laariyai munpadhivu sei · ₹%lld"
+          }
+        }
+      }
+    },
+    "Business": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தொழில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thozhil"
+          }
+        }
+      }
+    },
+    "Business name": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிறுவனத்தின் பெயர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niruvanathin peyar"
+          }
+        }
+      }
+    },
+    "Buy directly from farms": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணைகளிலிருந்து நேரடியாக வாங்குங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannaigalil neradiyaaga vaangungal"
+          }
+        }
+      }
+    },
+    "Buyer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாங்குபவர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaangubavar"
+          }
+        }
+      }
+    },
+    "Buyer Declined": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாங்குபவர் மறுத்தார்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaangubavar maruthaar"
+          }
+        }
+      }
+    },
+    "Buyers": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாங்குபவர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaangubavargal"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ரத்து செய்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rathu sei"
+          }
+        }
+      }
+    },
+    "Cancel booking": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "முன்பதிவை ரத்து செய்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Munpadhivai rathu sei"
+          }
+        }
+      }
+    },
+    "Cancel request": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கோரிக்கையை ரத்து செய்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korikkaiyai rathu sei"
+          }
+        }
+      }
+    },
+    "Cancel trip": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயணத்தை ரத்து செய்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payanathai rathu sei"
+          }
+        }
+      }
+    },
+    "Cancellation reason": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ரத்து செய்வதற்கான காரணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rathu seivadharkaana kaaranam"
+          }
+        }
+      }
+    },
+    "Cancelled": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ரத்தானது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rathaanadhu"
+          }
+        }
+      }
+    },
+    "Capacity in tonnes": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கொள்ளளவு (டன்)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kollalavu (ton)"
+          }
+        }
+      }
+    },
+    "Category": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வகை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vagai"
+          }
+        }
+      }
+    },
+    "Certificate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சான்றிதழ்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saandridhazh"
+          }
+        }
+      }
+    },
+    "Chandigarh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சண்டிகர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chandigarh"
+          }
+        }
+      }
+    },
+    "Check your email for a six-digit code.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆறு இலக்கக் குறியீட்டை மின்னஞ்சலில் பார்க்கவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aaru ilakka kuriyittai minnanjalil paarkkavum."
+          }
+        }
+      }
+    },
+    "Checkout closed. Check your order before retrying.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கட்டணத் திரை மூடப்பட்டது. மீண்டும் முயலும் முன் ஆர்டரைச் சரிபார்க்கவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kattana thirai moodappattadhu. Meendum muyalum mun orderai saripaarkkavum."
+          }
+        }
+      }
+    },
+    "Chengalpattu": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செங்கல்பட்டு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chengalpattu"
+          }
+        }
+      }
+    },
+    "Chennai": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சென்னை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chennai"
+          }
+        }
+      }
+    },
+    "Chhattisgarh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சத்தீஸ்கர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chhattisgarh"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neekku"
+          }
+        }
+      }
+    },
+    "Clear filters": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வடிகட்டிகளை நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vadikattigalai neekku"
+          }
+        }
+      }
+    },
+    "Clear selection": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தேர்வை நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thervai neekku"
+          }
+        }
+      }
+    },
+    "Close": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மூடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moodu"
+          }
+        }
+      }
+    },
+    "Closed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மூடப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moodappattadhu"
+          }
+        }
+      }
+    },
+    "Closed body": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மூடிய வண்டி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moodiya vandi"
+          }
+        }
+      }
+    },
+    "Coconut": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தேங்காய்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thengaai"
+          }
+        }
+      }
+    },
+    "Coimbatore": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கோயம்புத்தூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coimbatore"
+          }
+        }
+      }
+    },
+    "Comment": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கருத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karuthu"
+          }
+        }
+      }
+    },
+    "Complaint": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புகார்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pugaar"
+          }
+        }
+      }
+    },
+    "Completed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "முடிந்தவை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudindhavai"
+          }
+        }
+      }
+    },
+    "Confirm delivery": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விநியோகத்தை உறுதிப்படுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viniyogathai urudhippaduthu"
+          }
+        }
+      }
+    },
+    "Confirm loaded": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரக்கு ஏற்றியதை உறுதிப்படுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sarakku yetriyadhai urudhippaduthu"
+          }
+        }
+      }
+    },
+    "Confirm order for ₹%lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%lldக்கு ஆர்டரை உறுதிப்படுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%lld-ku orderai urudhippaduthu"
+          }
+        }
+      }
+    },
+    "Confirm the crop details before publishing.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பதிவிடும் முன் பயிர் விவரங்களை உறுதிப்படுத்துங்கள்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padhividum mun payir vivarangalai urudhippaduthungal."
+          }
+        }
+      }
+    },
+    "Confirm this action on your live account.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் கணக்கில் இந்தச் செயலை உறுதிப்படுத்துங்கள்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ungal kanakkil indha seyalai urudhippaduthungal."
+          }
+        }
+      }
+    },
+    "Confirmed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உறுதியானது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urudhiyaanadhu"
+          }
+        }
+      }
+    },
+    "Cotton": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பருத்தி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paruthi"
+          }
+        }
+      }
+    },
+    "Could not clear the saved session.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேமித்த அமர்வை நீக்க இயலவில்லை."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semitha amarvai neekka iyalavillai."
+          }
+        }
+      }
+    },
+    "Could not read photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "படத்தைத் திறக்க இயலவில்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padathai thirakka iyalavillai"
+          }
+        }
+      }
+    },
+    "Could not save your session.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அமர்வைச் சேமிக்க இயலவில்லை."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amarvai semikka iyalavillai."
+          }
+        }
+      }
+    },
+    "Create account": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணக்கை உருவாக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanakkai uruvaakku"
+          }
+        }
+      }
+    },
+    "Crop name": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிரின் பெயர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payirin peyar"
+          }
+        }
+      }
+    },
+    "Crop photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிரின் படம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payirin padam"
+          }
+        }
+      }
+    },
+    "Cuddalore": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடலூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuddalore"
+          }
+        }
+      }
+    },
+    "Dadra and Nagar Haveli and Daman and Diu": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தாத்ரா நகர் ஹவேலி மற்றும் டாமன் டையூ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dadra and Nagar Haveli and Daman and Diu"
+          }
+        }
+      }
+    },
+    "Decline job": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேலையை மறுக்கவும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velaiyai marukka"
+          }
+        }
+      }
+    },
+    "Decline offer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விலையை நிராகரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vilaiyai niraagari"
+          }
+        }
+      }
+    },
+    "Decline request": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கோரிக்கையை நிராகரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korikkaiyai niraagari"
+          }
+        }
+      }
+    },
+    "Delete listing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிர் பதிவை நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payir padhivai neekku"
+          }
+        }
+      }
+    },
+    "Delhi": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "டெல்லி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delhi"
+          }
+        }
+      }
+    },
+    "Delivered": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வழங்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazhangappattadhu"
+          }
+        }
+      }
+    },
+    "Delivery": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விநியோகம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viniyogam"
+          }
+        }
+      }
+    },
+    "Delivery address": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விநியோக முகவரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viniyoga mugavari"
+          }
+        }
+      }
+    },
+    "Demand": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தேவை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thevai"
+          }
+        }
+      }
+    },
+    "Describe the issue": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பிரச்சினையை விவரிக்கவும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pirachinaiyai vivarikkavum"
+          }
+        }
+      }
+    },
+    "Description": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விளக்கம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vilakkam"
+          }
+        }
+      }
+    },
+    "Dharmapuri": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தருமபுரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dharmapuri"
+          }
+        }
+      }
+    },
+    "Dindigul": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திண்டுக்கல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dindigul"
+          }
+        }
+      }
+    },
+    "Disable notifications": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அறிவிப்புகளை நிறுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arivippugalai niruthu"
+          }
+        }
+      }
+    },
+    "Distance": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தூரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thooram"
+          }
+        }
+      }
+    },
+    "Distance and price": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தூரமும் விலையும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thooramum vilaiyum"
+          }
+        }
+      }
+    },
+    "Distance filtering is available in Tamil Nadu. Showing the full market.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தமிழ்நாட்டில் மட்டும் தூரத்தைத் தேர்ந்தெடுக்கலாம். முழுச் சந்தையும் காட்டப்படுகிறது."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamil Naattukku mattum thoorathai therndhedukkalaam. Muzhu sandhaiyum kaattappadugiradhu."
+          }
+        }
+      }
+    },
+    "District": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மாவட்டம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maavattam"
+          }
+        }
+      }
+    },
+    "Driver": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஓட்டுநர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottunar"
+          }
+        }
+      }
+    },
+    "Driving Licence": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஓட்டுநர் உரிமம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottunar urimam"
+          }
+        }
+      }
+    },
+    "Driving licence": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஓட்டுநர் உரிமம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottunar urimam"
+          }
+        }
+      }
+    },
+    "Earnings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வருமானம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varumaanam"
+          }
+        }
+      }
+    },
+    "Edit listing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிர் விவரங்களை மாற்று"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payir vivarangalai maatru"
+          }
+        }
+      }
+    },
+    "Edit profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சுயவிவரத்தைத் திருத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suyavivarathai thiruthu"
+          }
+        }
+      }
+    },
+    "Email": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மின்னஞ்சல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minnanjal"
+          }
+        }
+      }
+    },
+    "Enable notifications": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அறிவிப்புகளை இயக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arivippugalai iyakku"
+          }
+        }
+      }
+    },
+    "Erode": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஈரோடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erode"
+          }
+        }
+      }
+    },
+    "Estimated crop value ₹%.2f": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மதிப்பிடப்பட்ட விலை ₹%.2f"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madhippidappatta vilai ₹%.2f"
+          }
+        }
+      }
+    },
+    "Expected kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "எதிர்பார்க்கும் அளவு (கிலோ)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edhirpaarkkum alavu (kilo)"
+          }
+        }
+      }
+    },
+    "Failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தோல்வி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tholvi"
+          }
+        }
+      }
+    },
+    "Farm": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannai"
+          }
+        }
+      }
+    },
+    "Farm address": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணை முகவரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannai mugavari"
+          }
+        }
+      }
+    },
+    "Farm area in acres": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணைப் பரப்பளவு (ஏக்கர்)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannai parappalavu (acre)"
+          }
+        }
+      }
+    },
+    "Farm dashboard": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணை நிலவரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannai nilavaram"
+          }
+        }
+      }
+    },
+    "Farm listings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணையின் பயிர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannaiyin payirgal"
+          }
+        }
+      }
+    },
+    "Farm name": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணையின் பெயர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannaiyin peyar"
+          }
+        }
+      }
+    },
+    "Farm photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணைப் படம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannai padam"
+          }
+        }
+      }
+    },
+    "Farm profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண்ணை விவரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pannai vivaram"
+          }
+        }
+      }
+    },
+    "Farmer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாயி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasayi"
+          }
+        }
+      }
+    },
+    "Farmer Accepted": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாயி ஏற்றார்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasayi yetraar"
+          }
+        }
+      }
+    },
+    "Farmer Card": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாயி அட்டை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasayi attai"
+          }
+        }
+      }
+    },
+    "Farmer Declined": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாயி மறுத்தார்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasayi maruthaar"
+          }
+        }
+      }
+    },
+    "Farmer card number": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாயி அட்டை எண்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasayi attai enn"
+          }
+        }
+      }
+    },
+    "Farming method": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாய முறை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasaya murai"
+          }
+        }
+      }
+    },
+    "Filters": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வடிகட்டிகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vadikattigal"
+          }
+        }
+      }
+    },
+    "Final ₹/kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இறுதி விலை ₹/கிலோ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Irudhi vilai ₹/kilo"
+          }
+        }
+      }
+    },
+    "Flowers": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மலர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malargal"
+          }
+        }
+      }
+    },
+    "Follow crop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிரைப் பின்தொடர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payirai pinthodaru"
+          }
+        }
+      }
+    },
+    "Following": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பின்தொடர்பவை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinthodarubavai"
+          }
+        }
+      }
+    },
+    "For farmers and drivers": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாயிகள் மற்றும் ஓட்டுநர்களுக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasayigalukkum ottunargalukkum"
+          }
+        }
+      }
+    },
+    "Forgot password?": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடவுச்சொல் மறந்துவிட்டதா?"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadavuchol marandhuvittadha?"
+          }
+        }
+      }
+    },
+    "Fruits": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பழங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pazhangal"
+          }
+        }
+      }
+    },
+    "Full name": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "முழுப் பெயர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muzhu peyar"
+          }
+        }
+      }
+    },
+    "GST": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஜிஎஸ்டி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GST"
+          }
+        }
+      }
+    },
+    "GSTIN": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஜிஎஸ்டி எண்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GST enn"
+          }
+        }
+      }
+    },
+    "Go offline": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேலை ஏற்பதை நிறுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velai yerpadhai niruthu"
+          }
+        }
+      }
+    },
+    "Go online": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேலை ஏற்கத் தொடங்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velai yerka thodangu"
+          }
+        }
+      }
+    },
+    "Goa": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கோவா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goa"
+          }
+        }
+      }
+    },
+    "Goods": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பொருட்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Porutkal"
+          }
+        }
+      }
+    },
+    "Grade": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tharam"
+          }
+        }
+      }
+    },
+    "Grade A": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏ தரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tharam"
+          }
+        }
+      }
+    },
+    "Grade B": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பி தரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "B tharam"
+          }
+        }
+      }
+    },
+    "Grade C": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சி தரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C tharam"
+          }
+        }
+      }
+    },
+    "Grains": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தானியங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dhaaniyangal"
+          }
+        }
+      }
+    },
+    "Groundnut": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிலக்கடலை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nilakkadalai"
+          }
+        }
+      }
+    },
+    "Grove": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தோப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thoppu"
+          }
+        }
+      }
+    },
+    "Gst Certificate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஜிஎஸ்டி சான்றிதழ்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GST saandridhazh"
+          }
+        }
+      }
+    },
+    "Gujarat": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "குஜராத்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gujarat"
+          }
+        }
+      }
+    },
+    "Harvest": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அறுவடை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aruvadai"
+          }
+        }
+      }
+    },
+    "Haryana": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஹரியானா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haryana"
+          }
+        }
+      }
+    },
+    "Held": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிறுத்தி வைக்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niruthi vaikkappattadhu"
+          }
+        }
+      }
+    },
+    "Help and support": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உதவி மற்றும் ஆதரவு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udhavi matrum aadharavu"
+          }
+        }
+      }
+    },
+    "Hidden": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மறைக்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maraikkappattadhu"
+          }
+        }
+      }
+    },
+    "Hide password": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடவுச்சொல்லை மறை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadavuchollai marai"
+          }
+        }
+      }
+    },
+    "Himachal Pradesh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இமாசலப் பிரதேசம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Himachal Pradesh"
+          }
+        }
+      }
+    },
+    "Hold period %lld hours": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "காத்திருப்பு %lld மணி நேரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaathiruppu %lld mani neram"
+          }
+        }
+      }
+    },
+    "I confirm the crop details": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிர் விவரங்களை உறுதிப்படுத்துகிறேன்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payir vivarangalai urudhippaduthugiren"
+          }
+        }
+      }
+    },
+    "IFSC": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IFSC குறியீடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IFSC kuriyidu"
+          }
+        }
+      }
+    },
+    "Identification": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அடையாள விவரங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adaiyaala vivarangal"
+          }
+        }
+      }
+    },
+    "In Progress": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செயலில் உள்ளது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seyalil ulladhu"
+          }
+        }
+      }
+    },
+    "In Transit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வழியில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazhiyil"
+          }
+        }
+      }
+    },
+    "Inbox": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செய்திப் பெட்டி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seidhi petti"
+          }
+        }
+      }
+    },
+    "Insufficient capacity": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "போதிய கொள்ளளவு இல்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podhiya kollalavu illai"
+          }
+        }
+      }
+    },
+    "Insurance expiry YYYY-MM-DD": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "காப்பீடு முடியும் நாள் YYYY-MM-DD"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaappeettu kaalam mudiyum naal YYYY-MM-DD"
+          }
+        }
+      }
+    },
+    "Jammu and Kashmir": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஜம்மு காஷ்மீர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jammu and Kashmir"
+          }
+        }
+      }
+    },
+    "Jharkhand": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஜார்க்கண்ட்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jharkhand"
+          }
+        }
+      }
+    },
+    "Jobs": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேலைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velaigal"
+          }
+        }
+      }
+    },
+    "Kallakurichi": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கள்ளக்குறிச்சி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kallakurichi"
+          }
+        }
+      }
+    },
+    "Kancheepuram": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "காஞ்சிபுரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kancheepuram"
+          }
+        }
+      }
+    },
+    "Kanyakumari": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கன்னியாகுமரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanyakumari"
+          }
+        }
+      }
+    },
+    "Karnataka": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கர்நாடகா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karnataka"
+          }
+        }
+      }
+    },
+    "Karur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கரூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karur"
+          }
+        }
+      }
+    },
+    "Kerala": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கேரளா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kerala"
+          }
+        }
+      }
+    },
+    "Krishnagiri": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கிருஷ்ணகிரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Krishnagiri"
+          }
+        }
+      }
+    },
+    "Ladakh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லடாக்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladakh"
+          }
+        }
+      }
+    },
+    "Lakshadweep": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லட்சத்தீவுகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lakshadweep"
+          }
+        }
+      }
+    },
+    "Land Record": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நில ஆவணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nila aavanam"
+          }
+        }
+      }
+    },
+    "Language": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மொழி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mozhi"
+          }
+        }
+      }
+    },
+    "Later": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பிறகு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piragu"
+          }
+        }
+      }
+    },
+    "Link account": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணக்கை இணை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanakkai inai"
+          }
+        }
+      }
+    },
+    "Listed crops": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பதிவிட்ட பயிர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padhivitta payirgal"
+          }
+        }
+      }
+    },
+    "Listings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிர்ப் பதிவுகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payir padhivugal"
+          }
+        }
+      }
+    },
+    "Load more": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மேலும் காட்டு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melum kaattu"
+          }
+        }
+      }
+    },
+    "Loaded": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏற்றப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yetrappattadhu"
+          }
+        }
+      }
+    },
+    "Loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏற்றுக் கட்டணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yetru kattanam"
+          }
+        }
+      }
+    },
+    "Local demand": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உள்ளூர் தேவை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ulloor thevai"
+          }
+        }
+      }
+    },
+    "Local test only": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உள்ளூர் சோதனை மட்டும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ulloor sodhanai mattum"
+          }
+        }
+      }
+    },
+    "Madhya Pradesh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மத்தியப் பிரதேசம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madhya Pradesh"
+          }
+        }
+      }
+    },
+    "Madurai": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மதுரை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madurai"
+          }
+        }
+      }
+    },
+    "Maharashtra": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மகாராஷ்டிரா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maharashtra"
+          }
+        }
+      }
+    },
+    "Mango": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மாம்பழம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maampazham"
+          }
+        }
+      }
+    },
+    "Manipur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மணிப்பூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manipur"
+          }
+        }
+      }
+    },
+    "Mark as read": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "படித்ததாகக் குறி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padithadhaaga kuri"
+          }
+        }
+      }
+    },
+    "Market": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சந்தை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sandhai"
+          }
+        }
+      }
+    },
+    "Maximum ₹/kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அதிகபட்ச விலை ₹/கிலோ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adhigapatcha vilai ₹/kilo"
+          }
+        }
+      }
+    },
+    "Mayiladuthurai": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மயிலாடுதுறை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mayiladuthurai"
+          }
+        }
+      }
+    },
+    "Meghalaya": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மேகாலயா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meghalaya"
+          }
+        }
+      }
+    },
+    "Message %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@க்கு செய்தி அனுப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@-kku seidhi anuppu"
+          }
+        }
+      }
+    },
+    "Messages": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செய்திகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seidhigal"
+          }
+        }
+      }
+    },
+    "Millets": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சிறுதானியங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sirudhaaniyangal"
+          }
+        }
+      }
+    },
+    "Minimum order in kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "குறைந்தபட்ச அளவு (கிலோ)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuraindhapatcha alavu (kilo)"
+          }
+        }
+      }
+    },
+    "Minimum ₹/kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "குறைந்தபட்ச விலை ₹/கிலோ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuraindhapatcha vilai ₹/kilo"
+          }
+        }
+      }
+    },
+    "Mizoram": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மிசோரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mizoram"
+          }
+        }
+      }
+    },
+    "Msme Certificate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "எம்எஸ்எம்இ சான்றிதழ்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MSME saandridhazh"
+          }
+        }
+      }
+    },
+    "My details": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "என் விவரங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En vivarangal"
+          }
+        }
+      }
+    },
+    "My tickets": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "என் உதவிக் கோரிக்கைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En udhavi korikkaigal"
+          }
+        }
+      }
+    },
+    "My truck": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "என் லாரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En laari"
+          }
+        }
+      }
+    },
+    "Nagaland": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நாகாலாந்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nagaland"
+          }
+        }
+      }
+    },
+    "Nagapattinam": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நாகப்பட்டினம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nagapattinam"
+          }
+        }
+      }
+    },
+    "Namakkal": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நாமக்கல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Namakkal"
+          }
+        }
+      }
+    },
+    "Nearby trucks": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அருகிலுள்ள லாரிகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arugilulla laarigal"
+          }
+        }
+      }
+    },
+    "New crop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதிய பயிர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudhiya payir"
+          }
+        }
+      }
+    },
+    "New password (8+ characters)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதிய கடவுச்சொல் (குறைந்தது 8 எழுத்துகள்)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudhiya kadavuchol (8+ ezhuthugal)"
+          }
+        }
+      }
+    },
+    "New quantity in kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதிய அளவு (கிலோ)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudhiya alavu (kilo)"
+          }
+        }
+      }
+    },
+    "New ticket": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதிய உதவிக் கோரிக்கை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudhiya udhavi korikkai"
+          }
+        }
+      }
+    },
+    "Newest": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதியவை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudhiyavai"
+          }
+        }
+      }
+    },
+    "Nilgiris": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீலகிரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nilgiris"
+          }
+        }
+      }
+    },
+    "No crops yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இன்னும் பயிர்கள் இல்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innum payirgal illai"
+          }
+        }
+      }
+    },
+    "No messages yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இன்னும் செய்திகள் இல்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innum seidhigal illai"
+          }
+        }
+      }
+    },
+    "No results. Pull down to refresh.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "முடிவுகள் இல்லை. புதுப்பிக்க கீழே இழுக்கவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudivugal illai. Pudhuppikka keezhe izhukkavum."
+          }
+        }
+      }
+    },
+    "No trucks available": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரிகள் கிடைக்கவில்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laarigal kidaikkavillai"
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அறிவிப்புகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arivippugal"
+          }
+        }
+      }
+    },
+    "Notifications disabled for local tests": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சோதனையில் அறிவிப்புகள் முடக்கப்பட்டுள்ளன"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sodhanaiyil arivippugal mudakkappattullana"
+          }
+        }
+      }
+    },
+    "Notifications enabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அறிவிப்புகள் இயக்கப்பட்டன"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arivippugal iyakkappattana"
+          }
+        }
+      }
+    },
+    "Number plate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாகன எண்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaagana enn"
+          }
+        }
+      }
+    },
+    "OK": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sari"
+          }
+        }
+      }
+    },
+    "Odisha": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஒடிசா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odisha"
+          }
+        }
+      }
+    },
+    "Offline test checkout": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இணையமில்லா கட்டணச் சோதனை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inaiyamillaa kattana sodhanai"
+          }
+        }
+      }
+    },
+    "Oilseeds": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "எண்ணெய் வித்துகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ennei vithugal"
+          }
+        }
+      }
+    },
+    "Onion": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வெங்காயம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vengaayam"
+          }
+        }
+      }
+    },
+    "Open": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திறந்துள்ளது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thirandhulladhu"
+          }
+        }
+      }
+    },
+    "Open body": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திறந்த வண்டி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thirandha vandi"
+          }
+        }
+      }
+    },
+    "Orange": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆரஞ்சு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aaranju"
+          }
+        }
+      }
+    },
+    "Orchard": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பழத்தோட்டம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pazhathottam"
+          }
+        }
+      }
+    },
+    "Order": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆர்டர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Order"
+          }
+        }
+      }
+    },
+    "Order code (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆர்டர் எண் (விருப்பம்)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Order enn (viruppam)"
+          }
+        }
+      }
+    },
+    "Order reviews": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆர்டர் மதிப்புரைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Order madhippuraigal"
+          }
+        }
+      }
+    },
+    "Orders": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆர்டர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordergal"
+          }
+        }
+      }
+    },
+    "Other": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மற்றவை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matravai"
+          }
+        }
+      }
+    },
+    "Owed": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வர வேண்டியது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vara vendiyadhu"
+          }
+        }
+      }
+    },
+    "PAN (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAN எண் (விருப்பம்)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAN enn (viruppam)"
+          }
+        }
+      }
+    },
+    "Paddy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நெல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nel"
+          }
+        }
+      }
+    },
+    "Paid": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செலுத்தப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seluthappattadhu"
+          }
+        }
+      }
+    },
+    "Password": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடவுச்சொல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadavuchol"
+          }
+        }
+      }
+    },
+    "Password updated. Sign in again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடவுச்சொல் மாற்றப்பட்டது. மீண்டும் உள்நுழையவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadavuchol maatrappattadhu. Meendum ul nuzhaiyavum."
+          }
+        }
+      }
+    },
+    "Pay ₹%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%@ செலுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%@ seluthu"
+          }
+        }
+      }
+    },
+    "Payment": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பணம் செலுத்துதல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panam seluthudhal"
+          }
+        }
+      }
+    },
+    "Payment verified": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பணம் செலுத்தியது உறுதியானது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panam seluthiyadhu urudhiyaanadhu"
+          }
+        }
+      }
+    },
+    "Payments unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பணம் செலுத்த இயலவில்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panam selutha iyalavillai"
+          }
+        }
+      }
+    },
+    "Payouts": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பண வரவுகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pana varavugal"
+          }
+        }
+      }
+    },
+    "Pending": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிலுவையில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niluvaiyil"
+          }
+        }
+      }
+    },
+    "Pending requests": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிலுவைக் கோரிக்கைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niluvai korikkaigal"
+          }
+        }
+      }
+    },
+    "Perambalur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பெரம்பலூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perambalur"
+          }
+        }
+      }
+    },
+    "Permit expiry YYYY-MM-DD": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அனுமதி முடியும் நாள் YYYY-MM-DD"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anumadhi mudiyum naal YYYY-MM-DD"
+          }
+        }
+      }
+    },
+    "Phone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தொலைபேசி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tholaipesi"
+          }
+        }
+      }
+    },
+    "Photo library": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புகைப்படங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pugaippadangal"
+          }
+        }
+      }
+    },
+    "Pickup": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஏற்றுமிடம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yetrumidam"
+          }
+        }
+      }
+    },
+    "Plate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாகன எண்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaagana enn"
+          }
+        }
+      }
+    },
+    "Platform fee": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தளக் கட்டணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thala kattanam"
+          }
+        }
+      }
+    },
+    "Please update the app to continue.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தொடரச் செயலியைப் புதுப்பிக்கவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thodara seyaliyai pudhuppikkavum."
+          }
+        }
+      }
+    },
+    "Pomegranate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மாதுளை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maadhulai"
+          }
+        }
+      }
+    },
+    "Preferences": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விருப்பங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viruppangal"
+          }
+        }
+      }
+    },
+    "Price changed. Refresh before paying.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விலை மாறியது. பணம் செலுத்தும் முன் புதுப்பிக்கவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vilai maariyadhu. Panam seluthum mun pudhuppikkavum."
+          }
+        }
+      }
+    },
+    "Price ↑": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "குறைந்த விலை முதலில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuraindha vilai mudhalil"
+          }
+        }
+      }
+    },
+    "Price ↓": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அதிக விலை முதலில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adhiga vilai mudhalil"
+          }
+        }
+      }
+    },
+    "Private transport": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சொந்தப் போக்குவரத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sondha pokkuvarathu"
+          }
+        }
+      }
+    },
+    "Protection": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பாதுகாப்புக் கட்டணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paadhukaappu kattanam"
+          }
+        }
+      }
+    },
+    "Publish listing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிரைப் பதிவிடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payirai padhividu"
+          }
+        }
+      }
+    },
+    "Puducherry": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதுச்சேரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puducherry"
+          }
+        }
+      }
+    },
+    "Pudukkottai": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதுக்கோட்டை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudukkottai"
+          }
+        }
+      }
+    },
+    "Pulses": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பருப்பு வகைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paruppu vagaigal"
+          }
+        }
+      }
+    },
+    "Punjab": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பஞ்சாப்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punjab"
+          }
+        }
+      }
+    },
+    "Quantity and price": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அளவும் விலையும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alavum vilaiyum"
+          }
+        }
+      }
+    },
+    "Quantity in kg (min %lld)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அளவு (குறைந்தது %lld கிலோ)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alavu (kuraindhadhu %lld kilo)"
+          }
+        }
+      }
+    },
+    "Radius %lld km": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சுற்றளவு %lld கி.மீ."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sutralavu %lld km"
+          }
+        }
+      }
+    },
+    "Radius in km (10–800)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சுற்றளவு கி.மீ. (10–800)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sutralavu km (10–800)"
+          }
+        }
+      }
+    },
+    "Rajasthan": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ராஜஸ்தான்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rajasthan"
+          }
+        }
+      }
+    },
+    "Ramanathapuram": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இராமநாதபுரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ramanathapuram"
+          }
+        }
+      }
+    },
+    "Ranipet": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இராணிப்பேட்டை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ranipet"
+          }
+        }
+      }
+    },
+    "Rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கட்டணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kattanam"
+          }
+        }
+      }
+    },
+    "Ratings and reviews": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மதிப்பீடுகள் மற்றும் விமர்சனங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madhippeedugal matrum vimarsanangal"
+          }
+        }
+      }
+    },
+    "Read all": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அனைத்தையும் படித்ததாகக் குறி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anaithaiyum padithadhaaga kuri"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தயார்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thayaar"
+          }
+        }
+      }
+    },
+    "Ready now": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இப்போது தயார்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ippodhu thayaar"
+          }
+        }
+      }
+    },
+    "Reason for declining (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிராகரிப்பதற்கான காரணம் (விருப்பம்)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niraagarikkum kaaranam (viruppam)"
+          }
+        }
+      }
+    },
+    "Received": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பெற்றது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Petradhu"
+          }
+        }
+      }
+    },
+    "Received by": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பெற்றவர் பெயர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Petravar peyar"
+          }
+        }
+      }
+    },
+    "Received by %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பெற்றவர் %@"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Petravar %@"
+          }
+        }
+      }
+    },
+    "Refund": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பணத்தைத் திரும்பப் பெறுதல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panathai thirumba perudhal"
+          }
+        }
+      }
+    },
+    "Registration number": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பதிவு எண்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padhivu enn"
+          }
+        }
+      }
+    },
+    "Rejected": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிராகரிக்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niraagarikkappattadhu"
+          }
+        }
+      }
+    },
+    "Released": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விடுவிக்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viduvikkappattadhu"
+          }
+        }
+      }
+    },
+    "Remove from saved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேமிப்பிலிருந்து நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semippilirundhu neekku"
+          }
+        }
+      }
+    },
+    "Remove photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "படத்தை நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padathai neekku"
+          }
+        }
+      }
+    },
+    "Repeat account number": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணக்கு எண்ணை மீண்டும் உள்ளிடவும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanakku ennai meendum ullidavum"
+          }
+        }
+      }
+    },
+    "Request %lld kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld கிலோ கோரவும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kilo ketkavum"
+          }
+        }
+      }
+    },
+    "Requests": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கோரிக்கைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korikkaigal"
+          }
+        }
+      }
+    },
+    "Require Face ID or passcode": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "முக அடையாளம் அல்லது கடவுக்குறியீடு தேவை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face ID alladhu kadavukkuriyeedu thevai"
+          }
+        }
+      }
+    },
+    "Reserved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஒதுக்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odhukkappattadhu"
+          }
+        }
+      }
+    },
+    "Reset password": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடவுச்சொல்லை மாற்று"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadavuchollai maatru"
+          }
+        }
+      }
+    },
+    "Resolved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தீர்க்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theerkkappattadhu"
+          }
+        }
+      }
+    },
+    "Retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மீண்டும் முயற்சி செய்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meendum muyarchi sei"
+          }
+        }
+      }
+    },
+    "Retry photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "படத்தை மீண்டும் பதிவேற்று"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padathai meendum padhivetru"
+          }
+        }
+      }
+    },
+    "Reviews": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மதிப்புரைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madhippuraigal"
+          }
+        }
+      }
+    },
+    "Rice": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அரிசி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arisi"
+          }
+        }
+      }
+    },
+    "Role": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பங்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pangu"
+          }
+        }
+      }
+    },
+    "Salem": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேலம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salem"
+          }
+        }
+      }
+    },
+    "Sales": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விற்பனை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virpanai"
+          }
+        }
+      }
+    },
+    "Save changes": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மாற்றங்களைச் சேமி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maatrangalai semi"
+          }
+        }
+      }
+    },
+    "Save crop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிரைச் சேமி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payirai semi"
+          }
+        }
+      }
+    },
+    "Save draft": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வரைவாகச் சேமி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varaivaaga semi"
+          }
+        }
+      }
+    },
+    "Saved crops": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேமித்த பயிர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semitha payirgal"
+          }
+        }
+      }
+    },
+    "Search crops": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயிர்களைத் தேடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payirgalai thedu"
+          }
+        }
+      }
+    },
+    "Send": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அனுப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuppu"
+          }
+        }
+      }
+    },
+    "Send email code": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மின்னஞ்சல் குறியீட்டை அனுப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minnanjal kuriyittai anuppu"
+          }
+        }
+      }
+    },
+    "Service unavailable. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேவை கிடைக்கவில்லை. பின்னர் முயலவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sevai kidaikkavillai. Pinnar muyalavum."
+          }
+        }
+      }
+    },
+    "Share delivery": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விநியோக விவரங்களைப் பகிர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viniyoga vivarangalai pagir"
+          }
+        }
+      }
+    },
+    "Show password": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடவுச்சொல்லைக் காட்டு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadavuchollai kaattu"
+          }
+        }
+      }
+    },
+    "Sign in": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உள்நுழை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ul nuzhai"
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வெளியேறு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veliyeru"
+          }
+        }
+      }
+    },
+    "Sikkim": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சிக்கிம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sikkim"
+          }
+        }
+      }
+    },
+    "Sivaganga": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சிவகங்கை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivaganga"
+          }
+        }
+      }
+    },
+    "Sort by": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வரிசைப்படுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varisaippaduthu"
+          }
+        }
+      }
+    },
+    "Spices": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மசாலாப் பொருட்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masaalaa porutkal"
+          }
+        }
+      }
+    },
+    "Standard fare (₹)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அடிப்படைக் கட்டணம் (₹)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adippadai kattanam (₹)"
+          }
+        }
+      }
+    },
+    "Start delivery": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விநியோகத்தைத் தொடங்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viniyogathai thodangu"
+          }
+        }
+      }
+    },
+    "State": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மாநிலம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maanilam"
+          }
+        }
+      }
+    },
+    "Status": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிலை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nilai"
+          }
+        }
+      }
+    },
+    "Stock photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மாதிரிப் படம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maadhiri padam"
+          }
+        }
+      }
+    },
+    "Subject": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தலைப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thalaippu"
+          }
+        }
+      }
+    },
+    "Submit for verification": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரிபார்ப்புக்கு அனுப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saripaarppukku anuppu"
+          }
+        }
+      }
+    },
+    "Submit review": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மதிப்புரையை அனுப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Madhippuraiyai anuppu"
+          }
+        }
+      }
+    },
+    "Submit ticket": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கோரிக்கையை அனுப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korikkaiyai anuppu"
+          }
+        }
+      }
+    },
+    "Sugarcane": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கரும்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karumbu"
+          }
+        }
+      }
+    },
+    "Suggested": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பரிந்துரைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parindhuraigal"
+          }
+        }
+      }
+    },
+    "Supply gap": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வழங்கல் பற்றாக்குறை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazhangal patraakkurai"
+          }
+        }
+      }
+    },
+    "Take photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புகைப்படம் எடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pugaippadam edu"
+          }
+        }
+      }
+    },
+    "Tamil Nadu": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தமிழ்நாடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamil Nadu"
+          }
+        }
+      }
+    },
+    "Telangana": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தெலங்கானா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telangana"
+          }
+        }
+      }
+    },
+    "Tenkasi": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தென்காசி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tenkasi"
+          }
+        }
+      }
+    },
+    "Thanjavur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தஞ்சாவூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanjavur"
+          }
+        }
+      }
+    },
+    "The farmer confirms the final price.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இறுதி விலையை விவசாயி உறுதி செய்வார்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Irudhi vilaiyai vivasayi urudhi seivaar."
+          }
+        }
+      }
+    },
+    "Theni": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தேனி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theni"
+          }
+        }
+      }
+    },
+    "Thoothukudi": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தூத்துக்குடி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thoothukudi"
+          }
+        }
+      }
+    },
+    "Tickets": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உதவிக் கோரிக்கைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udhavi korikkaigal"
+          }
+        }
+      }
+    },
+    "Tiruchirappalli": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திருச்சிராப்பள்ளி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiruchirappalli"
+          }
+        }
+      }
+    },
+    "Tirunelveli": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திருநெல்வேலி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tirunelveli"
+          }
+        }
+      }
+    },
+    "Tirupathur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திருப்பத்தூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tirupathur"
+          }
+        }
+      }
+    },
+    "Tiruppur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திருப்பூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiruppur"
+          }
+        }
+      }
+    },
+    "Tiruvallur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திருவள்ளூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiruvallur"
+          }
+        }
+      }
+    },
+    "Tiruvannamalai": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திருவண்ணாமலை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiruvannamalai"
+          }
+        }
+      }
+    },
+    "Tiruvarur": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திருவாரூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiruvarur"
+          }
+        }
+      }
+    },
+    "To %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செல்லுமிடம் %@"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sellumidam %@"
+          }
+        }
+      }
+    },
+    "Tomato": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தக்காளி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thakkaali"
+          }
+        }
+      }
+    },
+    "Tonnes": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "டன்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton"
+          }
+        }
+      }
+    },
+    "Total": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மொத்தம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motham"
+          }
+        }
+      }
+    },
+    "Track truck": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரியைக் கண்காணி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laariyai kankaani"
+          }
+        }
+      }
+    },
+    "Trip": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payanam"
+          }
+        }
+      }
+    },
+    "Trip fare": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயணக் கட்டணம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payana kattanam"
+          }
+        }
+      }
+    },
+    "Trips": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயணங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payanangal"
+          }
+        }
+      }
+    },
+    "Tripura": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திரிபுரா"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tripura"
+          }
+        }
+      }
+    },
+    "Truck": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laari"
+          }
+        }
+      }
+    },
+    "Truck and earnings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரி மற்றும் வருமானம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laari matrum varumaanam"
+          }
+        }
+      }
+    },
+    "Truck delivery": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரி விநியோகம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laari viniyogam"
+          }
+        }
+      }
+    },
+    "Turmeric": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மஞ்சள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manjal"
+          }
+        }
+      }
+    },
+    "Udyam": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உத்யம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udyam"
+          }
+        }
+      }
+    },
+    "Unable to complete": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "முடிக்க இயலவில்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudikka iyalavillai"
+          }
+        }
+      }
+    },
+    "Unfollow": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பின்தொடர்வதை நிறுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinthodarvadhai niruthu"
+          }
+        }
+      }
+    },
+    "Unlock Uzhavan": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உழவனைத் திறக்கவும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzhavanai thirakka"
+          }
+        }
+      }
+    },
+    "Unlock and reconnect": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திறந்து மீண்டும் இணை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thirandhu meendum inai"
+          }
+        }
+      }
+    },
+    "Unlock required": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திறக்க வேண்டும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thirakka vendum"
+          }
+        }
+      }
+    },
+    "Unverified": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரிபார்க்கப்படவில்லை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saripaarkkappadavillai"
+          }
+        }
+      }
+    },
+    "Upcoming": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விரைவில்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viraivil"
+          }
+        }
+      }
+    },
+    "Upcoming harvest": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வரவிருக்கும் அறுவடை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varavirukkum aruvadai"
+          }
+        }
+      }
+    },
+    "Update": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதுப்பி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudhuppi"
+          }
+        }
+      }
+    },
+    "Update available": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதிய பதிப்பு உள்ளது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pudhiya padhippu ulladhu"
+          }
+        }
+      }
+    },
+    "Update destination": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செல்லுமிடத்தை மாற்று"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sellumidathai maatru"
+          }
+        }
+      }
+    },
+    "Update quantity": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அளவை மாற்று"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alavai maatru"
+          }
+        }
+      }
+    },
+    "Upload photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "படத்தைப் பதிவேற்று"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padathai padhivetru"
+          }
+        }
+      }
+    },
+    "Urgent Crop": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அவசரப் பயிர் கோரிக்கை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avasara payir korikkai"
+          }
+        }
+      }
+    },
+    "Use Uzhavan Buy for buyer accounts.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாங்குபவர்கள் உழவன் பை செயலியைப் பயன்படுத்தவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaangubavargal Uzhavan Buy app-ai payanpaduthavum."
+          }
+        }
+      }
+    },
+    "Use Uzhavan for farmer and driver accounts.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விவசாயிகளும் ஓட்டுநர்களும் உழவன் செயலியைப் பயன்படுத்தவும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivasayigalum ottunargalum Uzhavan app-ai payanpaduthavum."
+          }
+        }
+      }
+    },
+    "Use private transport": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சொந்த வாகனத்தைப் பயன்படுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sondha vaaganathai payanpaduthu"
+          }
+        }
+      }
+    },
+    "Use truck service": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "லாரி சேவையைப் பயன்படுத்து"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laari sevaiyai payanpaduthu"
+          }
+        }
+      }
+    },
+    "Uttar Pradesh": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உத்தரப் பிரதேசம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uttar Pradesh"
+          }
+        }
+      }
+    },
+    "Uttarakhand": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உத்தராகண்ட்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uttarakhand"
+          }
+        }
+      }
+    },
+    "Uzhavan Plus": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உழவன் பிளஸ்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzhavan Plus"
+          }
+        }
+      }
+    },
+    "Uzhavan Plus · %lld months": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உழவன் பிளஸ் · %lld மாதங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzhavan Plus · %lld maadhangal"
+          }
+        }
+      }
+    },
+    "Variety": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ரகம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ragam"
+          }
+        }
+      }
+    },
+    "Variety and farming method": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ரகமும் விவசாய முறையும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ragamum vivasaya muraiyum"
+          }
+        }
+      }
+    },
+    "Vegetables": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "காய்கறிகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaaikarigal"
+          }
+        }
+      }
+    },
+    "Vehicle Insurance": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாகனக் காப்பீடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaagana kaappeetu"
+          }
+        }
+      }
+    },
+    "Vehicle Permit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாகன அனுமதிச் சீட்டு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaagana anumadhi seettu"
+          }
+        }
+      }
+    },
+    "Vehicle Rc": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாகனப் பதிவுச் சான்றிதழ்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaagana padhivu saandridhazh"
+          }
+        }
+      }
+    },
+    "Vehicle model": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாகன மாடல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaagana model"
+          }
+        }
+      }
+    },
+    "Vellore": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேலூர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vellore"
+          }
+        }
+      }
+    },
+    "Verification": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரிபார்ப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saripaarppu"
+          }
+        }
+      }
+    },
+    "Verified": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரிபார்க்கப்பட்டது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saripaarkkappattadhu"
+          }
+        }
+      }
+    },
+    "Verified seller": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரிபார்க்கப்பட்ட விற்பனையாளர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saripaarkkappatta virpanaiyaalar"
+          }
+        }
+      }
+    },
+    "Verified sellers only": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சரிபார்க்கப்பட்ட விற்பனையாளர்கள் மட்டும்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saripaarkkappatta virpanaiyaalargal mattum"
+          }
+        }
+      }
+    },
+    "Verifying payment": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பணம் சரிபார்க்கப்படுகிறது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panam saripaarkkappadugiradhu"
+          }
+        }
+      }
+    },
+    "Village or town": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கிராமம் அல்லது நகரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Graamam alladhu nagaram"
+          }
+        }
+      }
+    },
+    "Viluppuram": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விழுப்புரம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viluppuram"
+          }
+        }
+      }
+    },
+    "Virudhunagar": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "விருதுநகர்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virudhunagar"
+          }
+        }
+      }
+    },
+    "Visible to buyers": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வாங்குபவர்களுக்குக் காட்டு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaangubavargalukku kaattu"
+          }
+        }
+      }
+    },
+    "Waiting On User": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் பதிலுக்காக"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ungal badhilukkaaga"
+          }
+        }
+      }
+    },
+    "Warehouse": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கிடங்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kidangu"
+          }
+        }
+      }
+    },
+    "Welcome back": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மீண்டும் வருக"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meendum varuga"
+          }
+        }
+      }
+    },
+    "West Bengal": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மேற்கு வங்கம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "West Bengal"
+          }
+        }
+      }
+    },
+    "Write a message": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "செய்தியை எழுதுங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seidhi ezhudhungal"
+          }
+        }
+      }
+    },
+    "You": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neengal"
+          }
+        }
+      }
+    },
+    "Your details": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் விவரங்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ungal vivarangal"
+          }
+        }
+      }
+    },
+    "₹ per kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கிலோ விலை (₹)"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kilo vilai (₹)"
+          }
+        }
+      }
+    },
+    "₹ per km": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கி.மீ. கட்டணம் ₹"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Km kattanam ₹"
+          }
+        }
+      }
+    },
+    "₹%.2f/kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%.2f/கிலோ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%.2f/kilo"
+          }
+        }
+      }
+    },
+    "₹%lld/kg": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%lld/கிலோ"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₹%lld/kilo"
+          }
+        }
+      }
+    },
+    "Report or block": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புகாரளி அல்லது தடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report seyya alladhu thadukka"
+          }
+        }
+      }
+    },
+    "Report": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புகாரளி"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report seyyavum"
+          }
+        }
+      }
+    },
+    "Block this person": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இவரைத் தடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ivarai thadukkavum"
+          }
+        }
+      }
+    },
+    "Block this person?": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இவரைத் தடுக்கவா?"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ivarai thadukkava?"
+          }
+        }
+      }
+    },
+    "Block": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தடு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thadu"
+          }
+        }
+      }
+    },
+    "Spam": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஸ்பேம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spam"
+          }
+        }
+      }
+    },
+    "Fraud or a fake listing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மோசடி அல்லது போலிப் பட்டியல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mosadi alladhu poli listing"
+          }
+        }
+      }
+    },
+    "Abusive or threatening": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அவதூறு அல்லது மிரட்டல்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avadhooru alladhu mirattal"
+          }
+        }
+      }
+    },
+    "Inappropriate content": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பொருத்தமற்ற உள்ளடக்கம்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Porutthamatra ulladakkam"
+          }
+        }
+      }
+    },
+    "Something else": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "வேறு ஏதாவது"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vera edhavadhu"
+          }
+        }
+      }
+    },
+    "Report sent. Our team will review it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புகார் அனுப்பப்பட்டது. எங்கள் குழு ஆய்வு செய்யும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pugaar anuppappattadhu. Engal kuzhu paarkkum."
+          }
+        }
+      }
+    },
+    "You won’t see each other’s messages or listings. You can unblock them from your account.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஒருவருக்கொருவர் செய்திகளையும் பட்டியல்களையும் பார்க்க முடியாது. உங்கள் கணக்கிலிருந்து தடையை நீக்கலாம்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oruvarukkoruvar message, listing paarkka mudiyaadhu. Unga account-il irundhu thadaiyai neekkalaam."
+          }
+        }
+      }
+    },
+    "Blocked people": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தடுக்கப்பட்டவர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thadukkappattavargal"
+          }
+        }
+      }
+    },
+    "You haven’t blocked anyone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீங்கள் யாரையும் தடுக்கவில்லை."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neenga yaaraiyum thadukkavillai."
+          }
+        }
+      }
+    },
+    "Unblock": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தடையை நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thadaiyai neekku"
+          }
+        }
+      }
+    },
+    "Delete account": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணக்கை நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Account-ai neekku"
+          }
+        }
+      }
+    },
+    "Delete permanently": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நிரந்தரமாக நீக்கு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nirandharamaaga neekku"
+          }
+        }
+      }
+    },
+    "This erases your personal details and documents and cannot be undone. Past order and payment records are kept without your identity.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இது உங்கள் தனிப்பட்ட விவரங்களையும் ஆவணங்களையும் அழிக்கும்; மீட்க முடியாது. பழைய ஆர்டர், பணப் பதிவுகள் உங்கள் அடையாளம் இன்றி வைக்கப்படும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idhu unga thanippatta vivarangal, aavanangalai azhikkum; meetka mudiyaadhu. Pazhaiya order, payment padhivugal unga adaiyaalam illaamal vaikkappadum."
+          }
+        }
+      }
+    },
+    "Privacy and safety": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தனியுரிமை மற்றும் பாதுகாப்பு"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thaniyurimai matrum paadhukaappu"
+          }
+        }
+      }
+    },
+    "Privacy policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தனியுரிமைக் கொள்கை"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thaniyurimai kolgai"
+          }
+        }
+      }
+    },
+    "Terms of use": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயன்பாட்டு விதிமுறைகள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payanpaattu vidhimuraigal"
+          }
+        }
+      }
+    },
+    "By signing in you agree to the Terms of use": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உள்நுழைவதன் மூலம் பயன்பாட்டு விதிமுறைகளை ஏற்கிறீர்கள்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in seivadhan moolam vidhimuraigalai yerkireergal"
+          }
+        }
+      }
+    },
+    "I agree to the Terms of use": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயன்பாட்டு விதிமுறைகளை ஏற்கிறேன்"
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vidhimuraigalai yerkiren"
+          }
+        }
+      }
+    },
+    "You must be 18 or older to use Uzhavan.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzhavan பயன்படுத்த 18 வயது அல்லது அதற்கு மேல் இருக்க வேண்டும்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzhavan payanpadutha 18 vayadhu alladhu adhukku mela irukkanum."
+          }
+        }
+      }
+    },
+    "Post only your own, truthful listings. Do not post abusive, fraudulent, illegal or offensive content.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் சொந்த, உண்மையான பட்டியல்களை மட்டும் இடுங்கள். அவதூறான, மோசடியான, சட்டவிரோதமான அல்லது புண்படுத்தும் உள்ளடக்கத்தை இடாதீர்கள்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unga sondha, unmaiyaana listing mattum podunga. Avadhooru, mosadi, sattavirodha alladhu punpaduthum ulladakkam podaadheenga."
+          }
+        }
+      }
+    },
+    "There is no tolerance for objectionable content or abusive users. We remove such content and close the accounts that post it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆட்சேபகரமான உள்ளடக்கமும் தவறாக நடப்பவர்களும் அனுமதிக்கப்படார். அத்தகைய உள்ளடக்கத்தை நீக்கி, அதை இட்ட கணக்குகளை மூடுவோம்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aatchebagaramaana ulladakkam, thavaraaga nadappavargal anumadhikkappada maattaargal. Appadippatta ulladakkathai neekki, pottavar account-ai mooduvom."
+          }
+        }
+      }
+    },
+    "You can report or block any listing or chat. We review reports within 24 hours.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "எந்தப் பட்டியலையும் அரட்டையையும் புகாரளிக்கலாம் அல்லது தடுக்கலாம். புகார்களை 24 மணி நேரத்திற்குள் ஆய்வு செய்வோம்."
+          }
+        },
+        "ta-Latn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Endha listing, chat-aiyum report alladhu block seyyalaam. Pugaargalai 24 mani nerathukkul paarppom."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

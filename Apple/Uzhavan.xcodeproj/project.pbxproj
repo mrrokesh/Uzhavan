@@ -1,0 +1,720 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B733C95C1A4B45538F430E /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35EB2D638F7973894BB1FE15 /* Account.swift */; };
+		0126894C71B58E09768D41C1 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = A66A02BBEA45AD06247B7AE3 /* Design.swift */; };
+		065F6C71D486FC308FA3897B /* TestData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A5911824FDB2783BD1AAEB4 /* TestData.swift */; };
+		0897D3D20FEF20CEBA6B7A1B /* pomegranate.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8686638E48816370E9989101 /* pomegranate.jpg */; };
+		0DA81C219FED1B72070F0CAD /* Market.swift in Sources */ = {isa = PBXBuildFile; fileRef = 715CAB91F201AC93532700E5 /* Market.swift */; };
+		110ECEBF0B4D3E40075E4802 /* buyer.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C2A1974D387D40D6ADCBF9C2 /* buyer.jpg */; };
+		117893AB82F5D1AD75D34765 /* ramesh.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BC7A4736602F1684C4EE5A72 /* ramesh.jpg */; };
+		11AC9C2BF85F6C7CC889ED22 /* farm.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CFB8CEB7F0D42711257C89B2 /* farm.jpg */; };
+		15DF15843AB5A443DBBEC2B6 /* minitruck.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 45B4A4ECC9364B9656F93523 /* minitruck.jpg */; };
+		174CA740ED7A5A114C598A87 /* Tools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2821D3F825381BEC066B6BBB /* Tools.swift */; };
+		19C182D0519349DABDF5CE5D /* selvam.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 37A8E6180BD510A8BC3A0233 /* selvam.jpg */; };
+		2132705844630A3B002855C3 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E3300864630C28F1FD802B44 /* Localizable.xcstrings */; };
+		223362420E829FAE346BF120 /* turmeric.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A6E8E25072564E0563FA3425 /* turmeric.jpg */; };
+		25509B6C0D0C7598F0187048 /* grove.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FE198F3308A2F9D521FE3218 /* grove.jpg */; };
+		2ECA8351BD52786647A520C7 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = A66A02BBEA45AD06247B7AE3 /* Design.swift */; };
+		309AA06F63ACCAF1B6F4C181 /* Push.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD8E342235947FC5CFFA6BF /* Push.swift */; };
+		313D886835687AC65B0087B7 /* Commerce.swift in Sources */ = {isa = PBXBuildFile; fileRef = A546DA50C9A6BE1E5BFBA787 /* Commerce.swift */; };
+		3410F7A4BB218DB804193B23 /* muthu.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6AC813431EF6853D6DAE29EE /* muthu.jpg */; };
+		383D13ECB2243E756D87FC46 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DFD7CC0E0218F3F91D536385 /* PrivacyInfo.xcprivacy */; };
+		3AB95AA12419FB710C9C0572 /* farm.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CFB8CEB7F0D42711257C89B2 /* farm.jpg */; };
+		3C82D4C4C911BDE9699881DC /* lcv.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8361CCF2EA1E4738C5457438 /* lcv.jpg */; };
+		41BAA43E2373357B073F1C24 /* arul.jpg in Resources */ = {isa = PBXBuildFile; fileRef = ED1482178B1F7B8CFD504338 /* arul.jpg */; };
+		429D3E8F9463BF79CD444A1C /* Safety.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EDD679ED8876B68DB9C6A70 /* Safety.swift */; };
+		45F93E611F5F57E89A93F047 /* Partner.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A5BEEAA80BB025C8315EDAE /* Partner.xcassets */; };
+		4F5F10DD165A7FA947D5DC11 /* kannan.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 60EB32A5AAC859341F874766 /* kannan.jpg */; };
+		5439844904F1940DF36097FA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DFD7CC0E0218F3F91D536385 /* PrivacyInfo.xcprivacy */; };
+		5AB179703271536D97ADF8A2 /* grove.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FE198F3308A2F9D521FE3218 /* grove.jpg */; };
+		5B44C2CFFCF0E5D2A8B0D8CC /* orange.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4234B27F49324D93B033860C /* orange.jpg */; };
+		60FE524AC9882B948F1A062D /* Tools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2821D3F825381BEC066B6BBB /* Tools.swift */; };
+		742A8103C98D6CF09CA3AF3A /* warehouse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E4F4685176AA2E09A9DB1981 /* warehouse.jpg */; };
+		7D603286ECD50711A9B5F0DC /* muthu.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6AC813431EF6853D6DAE29EE /* muthu.jpg */; };
+		7D8ECC40B734F599D229A851 /* arul.jpg in Resources */ = {isa = PBXBuildFile; fileRef = ED1482178B1F7B8CFD504338 /* arul.jpg */; };
+		856E342F8F30B14501023962 /* Access.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A5EE507ACFDBF10539B51 /* Access.swift */; };
+		8EB7439235C6E4E3FDE51341 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E3300864630C28F1FD802B44 /* Localizable.xcstrings */; };
+		90BD50637C942A64A73A6F7C /* Safety.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EDD679ED8876B68DB9C6A70 /* Safety.swift */; };
+		93AA799DDFC4D5C85910367A /* kannan.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 60EB32A5AAC859341F874766 /* kannan.jpg */; };
+		942B9057DD9F72DD432D46CB /* truck.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 816AA25221E180A5EBEE8A41 /* truck.jpg */; };
+		96496745341AF900B099CE7D /* Commerce.swift in Sources */ = {isa = PBXBuildFile; fileRef = A546DA50C9A6BE1E5BFBA787 /* Commerce.swift */; };
+		9A79318AAB444C5F3CB92694 /* Buyer.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9738805803549591E024A074 /* Buyer.xcassets */; };
+		9CBEC6CF503AE8110F5C7EE0 /* orange.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4234B27F49324D93B033860C /* orange.jpg */; };
+		9DB621AD891C9C0D00469B32 /* turmeric.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A6E8E25072564E0563FA3425 /* turmeric.jpg */; };
+		A16A093DDF7F7B142C27AB1D /* Business.swift in Sources */ = {isa = PBXBuildFile; fileRef = 972A31F428C61BBB06F59308 /* Business.swift */; };
+		A16F18F2DE83A9F09BEE1F6F /* orchard.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 57923A8B7FDDA7072C597344 /* orchard.jpg */; };
+		A2E7BC1B5839F7FCA303F53B /* Smoke.swift in Sources */ = {isa = PBXBuildFile; fileRef = C84BBD012E87034AA840B179 /* Smoke.swift */; };
+		A9551D83142470E5929C49C0 /* warehouse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E4F4685176AA2E09A9DB1981 /* warehouse.jpg */; };
+		B4E60869F59C37A3E0E7FC70 /* Push.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD8E342235947FC5CFFA6BF /* Push.swift */; };
+		B886ADD34B4FE673B40DA49E /* truck.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 816AA25221E180A5EBEE8A41 /* truck.jpg */; };
+		BAEAE0945A21042B51850204 /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35EB2D638F7973894BB1FE15 /* Account.swift */; };
+		BC1C85389600F12305867819 /* Market.swift in Sources */ = {isa = PBXBuildFile; fileRef = 715CAB91F201AC93532700E5 /* Market.swift */; };
+		BDA984D04DF757D61C5CF9CD /* minitruck.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 45B4A4ECC9364B9656F93523 /* minitruck.jpg */; };
+		C397EE161CBA740ED47A6F17 /* Business.swift in Sources */ = {isa = PBXBuildFile; fileRef = 972A31F428C61BBB06F59308 /* Business.swift */; };
+		D00B1B8D2E388FE59D0CFD4A /* pomegranate.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8686638E48816370E9989101 /* pomegranate.jpg */; };
+		D5529172B4D041F7BB32D2B6 /* buyer.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C2A1974D387D40D6ADCBF9C2 /* buyer.jpg */; };
+		D6AC660816DCC661E1FFDDC0 /* lcv.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8361CCF2EA1E4738C5457438 /* lcv.jpg */; };
+		DA9B8A91F934023BE1FF3F01 /* Access.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A5EE507ACFDBF10539B51 /* Access.swift */; };
+		DBEA12BDA943D0B410140C8D /* orchard.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 57923A8B7FDDA7072C597344 /* orchard.jpg */; };
+		DF4BCA63240EC3941D45133A /* selvam.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 37A8E6180BD510A8BC3A0233 /* selvam.jpg */; };
+		DFD45874E5940094D3F9F6D5 /* TestData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A5911824FDB2783BD1AAEB4 /* TestData.swift */; };
+		F66B6F99B8D987970E7C4255 /* Discover.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3142D1E19663F3F28732EB7 /* Discover.swift */; };
+		F7EA1A0FE98C9CA8BE62F42A /* ramesh.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BC7A4736602F1684C4EE5A72 /* ramesh.jpg */; };
+		F89D92AD1C41CEF30D209E03 /* Discover.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3142D1E19663F3F28732EB7 /* Discover.swift */; };
+		FA98B84FE8F913531B5F9803 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1B9CD4C8C4DF1C71179CC8 /* App.swift */; };
+		FC575295BD166325A5E8A3B2 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1B9CD4C8C4DF1C71179CC8 /* App.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A711FE9C04983EEA4B926E4F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8B147AD1A9ADDF508FAB1AFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AB2F767A592541EFA74D1EA;
+			remoteInfo = Buyer;
+		};
+		B8B229AC93A1B482EDF2D046 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8B147AD1A9ADDF508FAB1AFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73AD949E00E862F7F8CD6E69;
+			remoteInfo = Partner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08C834497F969C741D11D3F0 /* SmokeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SmokeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2821D3F825381BEC066B6BBB /* Tools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tools.swift; sourceTree = "<group>"; };
+		35EB2D638F7973894BB1FE15 /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		37A8E6180BD510A8BC3A0233 /* selvam.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = selvam.jpg; sourceTree = "<group>"; };
+		4234B27F49324D93B033860C /* orange.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = orange.jpg; sourceTree = "<group>"; };
+		45B4A4ECC9364B9656F93523 /* minitruck.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = minitruck.jpg; sourceTree = "<group>"; };
+		4EDD679ED8876B68DB9C6A70 /* Safety.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Safety.swift; sourceTree = "<group>"; };
+		57923A8B7FDDA7072C597344 /* orchard.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = orchard.jpg; sourceTree = "<group>"; };
+		5F1B9CD4C8C4DF1C71179CC8 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		60EB32A5AAC859341F874766 /* kannan.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = kannan.jpg; sourceTree = "<group>"; };
+		6A5911824FDB2783BD1AAEB4 /* TestData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestData.swift; sourceTree = "<group>"; };
+		6AC813431EF6853D6DAE29EE /* muthu.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = muthu.jpg; sourceTree = "<group>"; };
+		715CAB91F201AC93532700E5 /* Market.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Market.swift; sourceTree = "<group>"; };
+		7A5BEEAA80BB025C8315EDAE /* Partner.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Partner.xcassets; sourceTree = "<group>"; };
+		7DD8E342235947FC5CFFA6BF /* Push.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Push.swift; sourceTree = "<group>"; };
+		816AA25221E180A5EBEE8A41 /* truck.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = truck.jpg; sourceTree = "<group>"; };
+		8200F2DBF9FE5BB69091C9F6 /* Partner.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Partner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8361CCF2EA1E4738C5457438 /* lcv.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = lcv.jpg; sourceTree = "<group>"; };
+		8686638E48816370E9989101 /* pomegranate.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = pomegranate.jpg; sourceTree = "<group>"; };
+		8DBA57BFBD3C0910CF94CFBF /* Buyer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Buyer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E5A5EE507ACFDBF10539B51 /* Access.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Access.swift; sourceTree = "<group>"; };
+		972A31F428C61BBB06F59308 /* Business.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Business.swift; sourceTree = "<group>"; };
+		9738805803549591E024A074 /* Buyer.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Buyer.xcassets; sourceTree = "<group>"; };
+		A546DA50C9A6BE1E5BFBA787 /* Commerce.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Commerce.swift; sourceTree = "<group>"; };
+		A66A02BBEA45AD06247B7AE3 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		A6E8E25072564E0563FA3425 /* turmeric.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = turmeric.jpg; sourceTree = "<group>"; };
+		BC7A4736602F1684C4EE5A72 /* ramesh.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = ramesh.jpg; sourceTree = "<group>"; };
+		C2A1974D387D40D6ADCBF9C2 /* buyer.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = buyer.jpg; sourceTree = "<group>"; };
+		C84BBD012E87034AA840B179 /* Smoke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Smoke.swift; sourceTree = "<group>"; };
+		CFB8CEB7F0D42711257C89B2 /* farm.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = farm.jpg; sourceTree = "<group>"; };
+		D3142D1E19663F3F28732EB7 /* Discover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Discover.swift; sourceTree = "<group>"; };
+		DFD7CC0E0218F3F91D536385 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E3300864630C28F1FD802B44 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		E4F4685176AA2E09A9DB1981 /* warehouse.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = warehouse.jpg; sourceTree = "<group>"; };
+		ED1482178B1F7B8CFD504338 /* arul.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = arul.jpg; sourceTree = "<group>"; };
+		FE198F3308A2F9D521FE3218 /* grove.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = grove.jpg; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5E48202A6003F4B74FCBAFB9 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C84BBD012E87034AA840B179 /* Smoke.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		67A8D7F7AEBDA0F1F75823BE /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8E5A5EE507ACFDBF10539B51 /* Access.swift */,
+				35EB2D638F7973894BB1FE15 /* Account.swift */,
+				5F1B9CD4C8C4DF1C71179CC8 /* App.swift */,
+				972A31F428C61BBB06F59308 /* Business.swift */,
+				A546DA50C9A6BE1E5BFBA787 /* Commerce.swift */,
+				A66A02BBEA45AD06247B7AE3 /* Design.swift */,
+				D3142D1E19663F3F28732EB7 /* Discover.swift */,
+				E3300864630C28F1FD802B44 /* Localizable.xcstrings */,
+				715CAB91F201AC93532700E5 /* Market.swift */,
+				DFD7CC0E0218F3F91D536385 /* PrivacyInfo.xcprivacy */,
+				7DD8E342235947FC5CFFA6BF /* Push.swift */,
+				4EDD679ED8876B68DB9C6A70 /* Safety.swift */,
+				6A5911824FDB2783BD1AAEB4 /* TestData.swift */,
+				2821D3F825381BEC066B6BBB /* Tools.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6C7A9758679A6233D21B0F44 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8DBA57BFBD3C0910CF94CFBF /* Buyer.app */,
+				8200F2DBF9FE5BB69091C9F6 /* Partner.app */,
+				08C834497F969C741D11D3F0 /* SmokeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		718EAC3FEF438402F014CCA3 = {
+			isa = PBXGroup;
+			children = (
+				9738805803549591E024A074 /* Buyer.xcassets */,
+				7A5BEEAA80BB025C8315EDAE /* Partner.xcassets */,
+				84AE82EA57581E3016673474 /* images */,
+				67A8D7F7AEBDA0F1F75823BE /* Shared */,
+				5E48202A6003F4B74FCBAFB9 /* Tests */,
+				6C7A9758679A6233D21B0F44 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		84AE82EA57581E3016673474 /* images */ = {
+			isa = PBXGroup;
+			children = (
+				ED1482178B1F7B8CFD504338 /* arul.jpg */,
+				C2A1974D387D40D6ADCBF9C2 /* buyer.jpg */,
+				CFB8CEB7F0D42711257C89B2 /* farm.jpg */,
+				FE198F3308A2F9D521FE3218 /* grove.jpg */,
+				60EB32A5AAC859341F874766 /* kannan.jpg */,
+				8361CCF2EA1E4738C5457438 /* lcv.jpg */,
+				45B4A4ECC9364B9656F93523 /* minitruck.jpg */,
+				6AC813431EF6853D6DAE29EE /* muthu.jpg */,
+				4234B27F49324D93B033860C /* orange.jpg */,
+				57923A8B7FDDA7072C597344 /* orchard.jpg */,
+				8686638E48816370E9989101 /* pomegranate.jpg */,
+				BC7A4736602F1684C4EE5A72 /* ramesh.jpg */,
+				37A8E6180BD510A8BC3A0233 /* selvam.jpg */,
+				816AA25221E180A5EBEE8A41 /* truck.jpg */,
+				A6E8E25072564E0563FA3425 /* turmeric.jpg */,
+				E4F4685176AA2E09A9DB1981 /* warehouse.jpg */,
+			);
+			name = images;
+			path = Artwork/images;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BA5DBA4F645E239E2923A02 /* SmokeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61C90E7EF5E1E26E4F4058CF /* Build configuration list for PBXNativeTarget "SmokeTests" */;
+			buildPhases = (
+				92ACF3FA0EDF885BDB57A9B0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C97D0F5AA869728372401FAD /* PBXTargetDependency */,
+				3CD4911B80D8F6DA0D5931C0 /* PBXTargetDependency */,
+			);
+			name = SmokeTests;
+			packageProductDependencies = (
+			);
+			productName = SmokeTests;
+			productReference = 08C834497F969C741D11D3F0 /* SmokeTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4AB2F767A592541EFA74D1EA /* Buyer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 66BF78618A655D21782FB28F /* Build configuration list for PBXNativeTarget "Buyer" */;
+			buildPhases = (
+				43F3E62F92430FCD875B8C77 /* Sources */,
+				08374B5841058087B1280D44 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Buyer;
+			packageProductDependencies = (
+			);
+			productName = Buyer;
+			productReference = 8DBA57BFBD3C0910CF94CFBF /* Buyer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		73AD949E00E862F7F8CD6E69 /* Partner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83879A47FE301051C45577DE /* Build configuration list for PBXNativeTarget "Partner" */;
+			buildPhases = (
+				C492B0480330B0F886D8BDF3 /* Sources */,
+				FBF9F79E8CFCA4CD964D3393 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Partner;
+			packageProductDependencies = (
+			);
+			productName = Partner;
+			productReference = 8200F2DBF9FE5BB69091C9F6 /* Partner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8B147AD1A9ADDF508FAB1AFA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3BA5DBA4F645E239E2923A02 = {
+						DevelopmentTeam = A4TB97SH43;
+						TestTargetID = 73AD949E00E862F7F8CD6E69;
+					};
+					4AB2F767A592541EFA74D1EA = {
+						DevelopmentTeam = A4TB97SH43;
+					};
+					73AD949E00E862F7F8CD6E69 = {
+						DevelopmentTeam = A4TB97SH43;
+					};
+				};
+			};
+			buildConfigurationList = 91E24580DFB5B02D3E6C68E7 /* Build configuration list for PBXProject "Uzhavan" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ta,
+				"ta-Latn",
+			);
+			mainGroup = 718EAC3FEF438402F014CCA3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6C7A9758679A6233D21B0F44 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				73AD949E00E862F7F8CD6E69 /* Partner */,
+				4AB2F767A592541EFA74D1EA /* Buyer */,
+				3BA5DBA4F645E239E2923A02 /* SmokeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		08374B5841058087B1280D44 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A79318AAB444C5F3CB92694 /* Buyer.xcassets in Resources */,
+				2132705844630A3B002855C3 /* Localizable.xcstrings in Resources */,
+				5439844904F1940DF36097FA /* PrivacyInfo.xcprivacy in Resources */,
+				7D8ECC40B734F599D229A851 /* arul.jpg in Resources */,
+				D5529172B4D041F7BB32D2B6 /* buyer.jpg in Resources */,
+				3AB95AA12419FB710C9C0572 /* farm.jpg in Resources */,
+				5AB179703271536D97ADF8A2 /* grove.jpg in Resources */,
+				4F5F10DD165A7FA947D5DC11 /* kannan.jpg in Resources */,
+				3C82D4C4C911BDE9699881DC /* lcv.jpg in Resources */,
+				15DF15843AB5A443DBBEC2B6 /* minitruck.jpg in Resources */,
+				3410F7A4BB218DB804193B23 /* muthu.jpg in Resources */,
+				5B44C2CFFCF0E5D2A8B0D8CC /* orange.jpg in Resources */,
+				A16F18F2DE83A9F09BEE1F6F /* orchard.jpg in Resources */,
+				D00B1B8D2E388FE59D0CFD4A /* pomegranate.jpg in Resources */,
+				F7EA1A0FE98C9CA8BE62F42A /* ramesh.jpg in Resources */,
+				DF4BCA63240EC3941D45133A /* selvam.jpg in Resources */,
+				942B9057DD9F72DD432D46CB /* truck.jpg in Resources */,
+				223362420E829FAE346BF120 /* turmeric.jpg in Resources */,
+				A9551D83142470E5929C49C0 /* warehouse.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FBF9F79E8CFCA4CD964D3393 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EB7439235C6E4E3FDE51341 /* Localizable.xcstrings in Resources */,
+				45F93E611F5F57E89A93F047 /* Partner.xcassets in Resources */,
+				383D13ECB2243E756D87FC46 /* PrivacyInfo.xcprivacy in Resources */,
+				41BAA43E2373357B073F1C24 /* arul.jpg in Resources */,
+				110ECEBF0B4D3E40075E4802 /* buyer.jpg in Resources */,
+				11AC9C2BF85F6C7CC889ED22 /* farm.jpg in Resources */,
+				25509B6C0D0C7598F0187048 /* grove.jpg in Resources */,
+				93AA799DDFC4D5C85910367A /* kannan.jpg in Resources */,
+				D6AC660816DCC661E1FFDDC0 /* lcv.jpg in Resources */,
+				BDA984D04DF757D61C5CF9CD /* minitruck.jpg in Resources */,
+				7D603286ECD50711A9B5F0DC /* muthu.jpg in Resources */,
+				9CBEC6CF503AE8110F5C7EE0 /* orange.jpg in Resources */,
+				DBEA12BDA943D0B410140C8D /* orchard.jpg in Resources */,
+				0897D3D20FEF20CEBA6B7A1B /* pomegranate.jpg in Resources */,
+				117893AB82F5D1AD75D34765 /* ramesh.jpg in Resources */,
+				19C182D0519349DABDF5CE5D /* selvam.jpg in Resources */,
+				B886ADD34B4FE673B40DA49E /* truck.jpg in Resources */,
+				9DB621AD891C9C0D00469B32 /* turmeric.jpg in Resources */,
+				742A8103C98D6CF09CA3AF3A /* warehouse.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		43F3E62F92430FCD875B8C77 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA9B8A91F934023BE1FF3F01 /* Access.swift in Sources */,
+				00B733C95C1A4B45538F430E /* Account.swift in Sources */,
+				FC575295BD166325A5E8A3B2 /* App.swift in Sources */,
+				C397EE161CBA740ED47A6F17 /* Business.swift in Sources */,
+				313D886835687AC65B0087B7 /* Commerce.swift in Sources */,
+				2ECA8351BD52786647A520C7 /* Design.swift in Sources */,
+				F66B6F99B8D987970E7C4255 /* Discover.swift in Sources */,
+				BC1C85389600F12305867819 /* Market.swift in Sources */,
+				309AA06F63ACCAF1B6F4C181 /* Push.swift in Sources */,
+				90BD50637C942A64A73A6F7C /* Safety.swift in Sources */,
+				065F6C71D486FC308FA3897B /* TestData.swift in Sources */,
+				60FE524AC9882B948F1A062D /* Tools.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92ACF3FA0EDF885BDB57A9B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2E7BC1B5839F7FCA303F53B /* Smoke.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C492B0480330B0F886D8BDF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				856E342F8F30B14501023962 /* Access.swift in Sources */,
+				BAEAE0945A21042B51850204 /* Account.swift in Sources */,
+				FA98B84FE8F913531B5F9803 /* App.swift in Sources */,
+				A16A093DDF7F7B142C27AB1D /* Business.swift in Sources */,
+				96496745341AF900B099CE7D /* Commerce.swift in Sources */,
+				0126894C71B58E09768D41C1 /* Design.swift in Sources */,
+				F89D92AD1C41CEF30D209E03 /* Discover.swift in Sources */,
+				0DA81C219FED1B72070F0CAD /* Market.swift in Sources */,
+				B4E60869F59C37A3E0E7FC70 /* Push.swift in Sources */,
+				429D3E8F9463BF79CD444A1C /* Safety.swift in Sources */,
+				DFD45874E5940094D3F9F6D5 /* TestData.swift in Sources */,
+				174CA740ED7A5A114C598A87 /* Tools.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3CD4911B80D8F6DA0D5931C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4AB2F767A592541EFA74D1EA /* Buyer */;
+			targetProxy = A711FE9C04983EEA4B926E4F /* PBXContainerItemProxy */;
+		};
+		C97D0F5AA869728372401FAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73AD949E00E862F7F8CD6E69 /* Partner */;
+			targetProxy = B8B229AC93A1B482EDF2D046 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		36FEC6AC32D2DF97A8D0747D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Push.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Uzhavan Buy";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.uzhavan.buy;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) BUYER";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3E7D7FB0B098CEB46F63B114 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.uzhavan.smoketests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Partner;
+			};
+			name = Release;
+		};
+		7966B81A0EE0CF7C546B22AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = A4TB97SH43;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Photograph your crops, farm or verification documents.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock your Uzhavan account with Face ID.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		96BC69DBC0F3FF6BB702573A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Push.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = Uzhavan;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.uzhavan.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		99CD42B4EC06AACA37CC368A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.uzhavan.smoketests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Partner;
+			};
+			name = Debug;
+		};
+		CB33727AB6177265DC5A8106 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Push.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Uzhavan Buy";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.uzhavan.buy;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) BUYER";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D364840606AAC66486AFF983 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Push.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = Uzhavan;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.uzhavan.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F0C517BDDF03C5C5BF3E2AE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = A4TB97SH43;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Photograph your crops, farm or verification documents.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock your Uzhavan account with Face ID.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		61C90E7EF5E1E26E4F4058CF /* Build configuration list for PBXNativeTarget "SmokeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99CD42B4EC06AACA37CC368A /* Debug */,
+				3E7D7FB0B098CEB46F63B114 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		66BF78618A655D21782FB28F /* Build configuration list for PBXNativeTarget "Buyer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36FEC6AC32D2DF97A8D0747D /* Debug */,
+				CB33727AB6177265DC5A8106 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		83879A47FE301051C45577DE /* Build configuration list for PBXNativeTarget "Partner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96BC69DBC0F3FF6BB702573A /* Debug */,
+				D364840606AAC66486AFF983 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		91E24580DFB5B02D3E6C68E7 /* Build configuration list for PBXProject "Uzhavan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0C517BDDF03C5C5BF3E2AE0 /* Debug */,
+				7966B81A0EE0CF7C546B22AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8B147AD1A9ADDF508FAB1AFA /* Project object */;
+}

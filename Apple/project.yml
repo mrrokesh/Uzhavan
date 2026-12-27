@@ -1,0 +1,70 @@
+name: Uzhavan
+settings:
+  base:
+    DEVELOPMENT_TEAM: A4TB97SH43
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_NSFaceIDUsageDescription: "Unlock your Uzhavan account with Face ID."
+    INFOPLIST_KEY_NSCameraUsageDescription: "Photograph your crops, farm or verification documents."
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 3
+    INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    TARGETED_DEVICE_FAMILY: "1"
+    INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown"
+    SWIFT_VERSION: "5.0"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targetTemplates:
+  Mobile:
+    settings:
+      CODE_SIGN_ENTITLEMENTS: Push.entitlements
+      TARGETED_DEVICE_FAMILY: "1"
+    platform: iOS
+    type: application
+    deploymentTarget: "17.0"
+    sources:
+      - Shared
+      - Artwork/images
+targets:
+  Partner:
+    templates: [Mobile]
+    sources: [Partner.xcassets]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.uzhavan.app
+      INFOPLIST_KEY_CFBundleDisplayName: Uzhavan
+  Buyer:
+    templates: [Mobile]
+    sources: [Buyer.xcassets]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.uzhavan.buy
+      INFOPLIST_KEY_CFBundleDisplayName: Uzhavan Buy
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) BUYER
+  SmokeTests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Tests]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.uzhavan.smoketests
+      TEST_TARGET_NAME: Partner
+      ASSETCATALOG_COMPILER_APPICON_NAME: ""
+    dependencies:
+      - target: Partner
+      - target: Buyer
+schemes:
+  Partner:
+    build:
+      targets:
+        Partner: all
+  Buyer:
+    build:
+      targets:
+        Buyer: all
+  Smoke:
+    build:
+      targets:
+        Partner: all
+        Buyer: all
+        SmokeTests: [test]
+    test:
+      targets: [SmokeTests]
