@@ -5,6 +5,7 @@ import { hashPassword } from "../auth.js";
 import { prisma } from "../db.js";
 import { env } from "../env.js";
 import { notify } from "../notify.js";
+import { confirmResetCode, sendResetCode } from "../notifyEmail.js";
 import { audit } from "../audit.js";
 import { asyncHandler, HttpError } from "../http.js";
 import { LIMITS, enforce } from "../ratelimit.js";
@@ -24,6 +25,13 @@ export const passwordRouter = Router();
  */
 
 const MAX_ATTEMPTS = 5;
+
+/**
+ * Without a mail server, Rokesh Notify creates, emails and checks the code, as
+ * it does for sign-up. Otherwise the code is ours: stored hashed and delivered
+ * by SMTP, or printed to the log on a laptop with neither.
+ */
+const useNotify = env.emailDriver !== "smtp" && Boolean(env.notifyApiKey);
 
 /** Cryptographically random, and always six digits — no accidental "007123". */
 function makeCode(): string {
@@ -53,7 +61,7 @@ passwordRouter.post(
     enforce(req, "forgot-target", LIMITS.forgotTarget, email);
     const generic = {
       sent: true,
-      message: "If that account exists, a code is on its way. It expires in 15 minutes.",
+      message: "If that account exists, a code is on its way. It expires in a few minutes.",
     };
 
     const user = await prisma.user.findUnique({ where: { email } });
@@ -61,6 +69,13 @@ passwordRouter.post(
 
     // A blocked account must not be recoverable — that's the point of blocking.
     if (user.status === "BLOCKED") return res.json(generic);
+
+    if (useNotify) {
+      // A failed send must answer like any other, or it reveals the account.
+      // sendResetCode has already logged why.
+      await sendResetCode(user.email).catch(() => undefined);
+      return res.json(generic);
+    }
 
     // One live code at a time. A second request replaces the first rather than
     // leaving two valid ways in.
@@ -109,28 +124,42 @@ passwordRouter.post(
     };
     if (!user || user.status === "BLOCKED") refuse();
 
-    const reset = await prisma.passwordReset.findFirst({
-      where: { userId: user!.id, usedAt: null },
-      orderBy: { createdAt: "desc" },
-    });
-    if (!reset) refuse();
+    // Set only when the code is one of ours, so it can be marked used.
+    let resetId: string | null = null;
 
-    if (reset!.expiresAt < new Date()) refuse();
-
-    if (reset!.attempts >= MAX_ATTEMPTS) {
-      throw new HttpError(429, "Too many wrong codes. Ask for a new one.");
-    }
-
-    const given = Buffer.from(hashCode(code));
-    const stored = Buffer.from(reset!.codeHash);
-    const matches = given.length === stored.length && crypto.timingSafeEqual(given, stored);
-
-    if (!matches) {
-      await prisma.passwordReset.update({
-        where: { id: reset!.id },
-        data: { attempts: { increment: 1 } },
+    if (useNotify) {
+      const check = await confirmResetCode(email, code);
+      if (!check.valid) {
+        if (check.attemptsRemaining === 0) {
+          throw new HttpError(429, "Too many wrong codes. Ask for a new one.");
+        }
+        refuse();
+      }
+    } else {
+      const reset = await prisma.passwordReset.findFirst({
+        where: { userId: user!.id, usedAt: null },
+        orderBy: { createdAt: "desc" },
       });
-      refuse();
+      if (!reset) refuse();
+
+      if (reset!.expiresAt < new Date()) refuse();
+
+      if (reset!.attempts >= MAX_ATTEMPTS) {
+        throw new HttpError(429, "Too many wrong codes. Ask for a new one.");
+      }
+
+      const given = Buffer.from(hashCode(code));
+      const stored = Buffer.from(reset!.codeHash);
+      const matches = given.length === stored.length && crypto.timingSafeEqual(given, stored);
+
+      if (!matches) {
+        await prisma.passwordReset.update({
+          where: { id: reset!.id },
+          data: { attempts: { increment: 1 } },
+        });
+        refuse();
+      }
+      resetId = reset!.id;
     }
 
     await prisma.$transaction([
@@ -138,8 +167,9 @@ passwordRouter.post(
         where: { id: user!.id },
         data: { passwordHash: await hashPassword(password) },
       }),
-      prisma.passwordReset.update({
-        where: { id: reset!.id },
+      // Also retires any code of ours left over from before.
+      prisma.passwordReset.updateMany({
+        where: resetId ? { id: resetId } : { userId: user!.id, usedAt: null },
         data: { usedAt: new Date() },
       }),
     ]);
